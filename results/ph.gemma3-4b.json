@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "kept": 36,
+  "n": 36,
+  "failures": []
+ },
+ "tag": {
+  "kept": 36,
+  "n": 36,
+  "failures": []
+ },
+ "natural": {
+  "kept": 36,
+  "n": 36,
+  "failures": []
+ },
+ "natural+split": {
+  "kept": 36,
+  "n": 36,
+  "failures": []
+ }
+}

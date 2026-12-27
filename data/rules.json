@@ -1,0 +1,16 @@
+{
+ "keep_verbatim": ["Miro"],
+ "blocked": {
+  "en": ["kill","die","stupid","idiot","gun","beer","wine","sexy","damn"],
+  "vi": ["giết","chết","ngu","đồ ngốc","súng","bia rượu","rượu","khiêu dâm"],
+  "fr": ["tuer","mourir","stupide","idiot","idiote","pistolet","bière","vin","merde"],
+  "de": ["töten","sterben","dumm","idiot","pistole","bier","wein","scheiße"],
+  "es": ["matar","morir","estúpido","estúpida","idiota","pistola","cerveza","vino","mierda"]
+ },
+ "formal_address": {
+  "vi": ["quý khách","quý vị","ngài","anh","chị","cô","ông","bà","ngươi","mày"],
+  "fr": ["vous","votre","vos"],
+  "de": ["Sie","Ihr","Ihre","Ihnen","Ihren","Ihrem"],
+  "es": ["usted","ustedes"]
+ }
+}

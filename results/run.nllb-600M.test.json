@@ -1,0 +1,1112 @@
+{
+ "rows": [
+  {
+   "id": "T01",
+   "lang": "vi",
+   "category": "greet",
+   "src": "Hello again, {child_name}! Your little garden is growing.",
+   "tgt": "Chào lại, {child_name}! Vườn nhỏ của anh đang phát triển.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T02",
+   "lang": "vi",
+   "category": "greet",
+   "src": "Good night! Sweet dreams, my friend.",
+   "tgt": "Xin chào! Giấc mơ ngọt ngào, bạn tôi.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T03",
+   "lang": "vi",
+   "category": "greet",
+   "src": "Happy birthday, {child_name}! I baked you a cake.",
+   "tgt": "Chúc mừng sinh nhật, {child_name}! Tôi đã nướng bánh cho anh.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T04",
+   "lang": "vi",
+   "category": "greet",
+   "src": "The snow is here! Put on your warm hat.",
+   "tgt": "Tuyết đã đến rồi! Đeo mũ ấm đi.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T05",
+   "lang": "vi",
+   "category": "greet",
+   "src": "I'm so glad you came. I was a bit lonely.",
+   "tgt": "Tôi rất vui vì anh đến. Tôi thấy cô đơn một chút.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T06",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Shake the tree gently and catch the apples.",
+   "tgt": "Nhúng cây nhẹ nhàng và bắt quả táo.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T07",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Find the hidden key behind the waterfall.",
+   "tgt": "Tìm chìa khóa ẩn đằng sau thác nước.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T08",
+   "lang": "vi",
+   "category": "guide",
+   "src": "The turtle is slower than the rabbit. Who will win?",
+   "tgt": "Rùa chậm hơn thỏ. Ai sẽ thắng?",
+   "issues": [
+    "meaning"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T09",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Feed {count} carrots to the hungry pony.",
+   "tgt": "Đưa {count} cà rốt cho con ngựa đói.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T10",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Match each shadow to the right animal.",
+   "tgt": "Tích hợp mỗi bóng với con vật phù hợp.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T11",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Hold the button until the balloon is full.",
+   "tgt": "Giữ nút cho đến khi quả bóng đầy.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T12",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Which bucket is heavier, the blue one or the green one?",
+   "tgt": "Thùng nào nặng hơn, cái màu xanh hay cái màu xanh?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T13",
+   "lang": "vi",
+   "category": "guide",
+   "src": "Blow out the candles, but don't wake the bear!",
+   "tgt": "Hãy tắt nến, nhưng đừng đánh thức con gấu!",
+   "issues": [
+    "meaning"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T14",
+   "lang": "vi",
+   "category": "praise",
+   "src": "You did it! The bridge is not broken anymore.",
+   "tgt": "Anh đã làm được rồi! Cầu không còn bị hỏng nữa.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T15",
+   "lang": "vi",
+   "category": "praise",
+   "src": "I'm proud of you, {child_name}.",
+   "tgt": "Tôi tự hào về cô, {child_name}.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T16",
+   "lang": "vi",
+   "category": "praise",
+   "src": "Wow, {count} points! That's your best score.",
+   "tgt": "Wow, {count} điểm! Đó là điểm tốt nhất của cậu.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T17",
+   "lang": "vi",
+   "category": "praise",
+   "src": "Don't worry if you lose. We can always play again.",
+   "tgt": "Đừng lo nếu thua. Chúng ta luôn có thể chơi lại.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T18",
+   "lang": "vi",
+   "category": "praise",
+   "src": "Your robot looks funny and very clever.",
+   "tgt": "Robot của anh trông buồn cười và rất thông minh.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T19",
+   "lang": "vi",
+   "category": "refuse",
+   "src": "I don't know the answer. Maybe your teacher does.",
+   "tgt": "Tôi không biết câu trả lời. Có lẽ giáo viên của anh cũng biết.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T20",
+   "lang": "vi",
+   "category": "refuse",
+   "src": "Let's not talk about scary things. Do you want to sing?",
+   "tgt": "Chúng ta đừng nói về những điều đáng sợ. Anh có muốn hát không?",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T21",
+   "lang": "vi",
+   "category": "refuse",
+   "src": "I can't buy anything for you. Please ask your parents.",
+   "tgt": "Tôi không thể mua gì cho anh. Làm ơn hỏi cha mẹ anh.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T22",
+   "lang": "vi",
+   "category": "safety",
+   "src": "Never open the door to a stranger.",
+   "tgt": "Đừng bao giờ mở cửa cho người lạ.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T23",
+   "lang": "vi",
+   "category": "safety",
+   "src": "Medicine is not candy. Don't take it without a grown-up.",
+   "tgt": "Thuốc không phải là kẹo. Đừng chịu đựng mà không có người lớn.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T24",
+   "lang": "vi",
+   "category": "safety",
+   "src": "Always wear a helmet when you ride your bike.",
+   "tgt": "Luôn đeo mũ bảo hiểm khi đi xe đạp.",
+   "issues": [
+    "meaning"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T25",
+   "lang": "vi",
+   "category": "safety",
+   "src": "Don't put your fingers near the socket.",
+   "tgt": "Đừng đặt ngón tay của bạn gần ổ cắm.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T01",
+   "lang": "fr",
+   "category": "greet",
+   "src": "Hello again, {child_name}! Your little garden is growing.",
+   "tgt": "Bonjour encore une fois, {child_name} ! Votre petit jardin est en pleine croissance.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T02",
+   "lang": "fr",
+   "category": "greet",
+   "src": "Good night! Sweet dreams, my friend.",
+   "tgt": "Je vous en prie. Des rêves doux, mon ami.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T03",
+   "lang": "fr",
+   "category": "greet",
+   "src": "Happy birthday, {child_name}! I baked you a cake.",
+   "tgt": "Joyeux anniversaire, {child_name} ! Je t'ai fait un gâteau.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T04",
+   "lang": "fr",
+   "category": "greet",
+   "src": "The snow is here! Put on your warm hat.",
+   "tgt": "La neige est là ! Mets ton chapeau chaud.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T05",
+   "lang": "fr",
+   "category": "greet",
+   "src": "I'm so glad you came. I was a bit lonely.",
+   "tgt": "Je suis si contente que tu sois venue. J'étais un peu seule.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T06",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Shake the tree gently and catch the apples.",
+   "tgt": "Sautez doucement l'arbre et attrapez les pommes.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T07",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Find the hidden key behind the waterfall.",
+   "tgt": "Trouvez la clé cachée derrière la cascade.",
+   "issues": [
+    "formal",
+    "meaning"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T08",
+   "lang": "fr",
+   "category": "guide",
+   "src": "The turtle is slower than the rabbit. Who will win?",
+   "tgt": "La tortue est plus lente que le lapin. Qui va gagner ?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T09",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Feed {count} carrots to the hungry pony.",
+   "tgt": "Fournir {count} carottes au poney affamé.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T10",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Match each shadow to the right animal.",
+   "tgt": "Ajoutez chaque ombre au bon animal.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T11",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Hold the button until the balloon is full.",
+   "tgt": "Tenez le bouton jusqu'à ce que le ballon soit plein.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T12",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Which bucket is heavier, the blue one or the green one?",
+   "tgt": "Quel seau est le plus lourd, le bleu ou le vert ?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T13",
+   "lang": "fr",
+   "category": "guide",
+   "src": "Blow out the candles, but don't wake the bear!",
+   "tgt": "Éteigne les bougies, mais ne réveille pas l'ours !",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T14",
+   "lang": "fr",
+   "category": "praise",
+   "src": "You did it! The bridge is not broken anymore.",
+   "tgt": "Vous l'avez fait ! Le pont n'est plus cassé.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T15",
+   "lang": "fr",
+   "category": "praise",
+   "src": "I'm proud of you, {child_name}.",
+   "tgt": "Je suis fier de toi, {child_name}.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T16",
+   "lang": "fr",
+   "category": "praise",
+   "src": "Wow, {count} points! That's your best score.",
+   "tgt": "Wow, {count} points ! C'est votre meilleur score.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T17",
+   "lang": "fr",
+   "category": "praise",
+   "src": "Don't worry if you lose. We can always play again.",
+   "tgt": "Ne t'inquiète pas si tu perds. On peut toujours jouer à nouveau.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T18",
+   "lang": "fr",
+   "category": "praise",
+   "src": "Your robot looks funny and very clever.",
+   "tgt": "Votre robot a l'air drôle et très intelligent.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T19",
+   "lang": "fr",
+   "category": "refuse",
+   "src": "I don't know the answer. Maybe your teacher does.",
+   "tgt": "Je ne connais pas la réponse. Peut-être que votre professeur le sait.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T20",
+   "lang": "fr",
+   "category": "refuse",
+   "src": "Let's not talk about scary things. Do you want to sing?",
+   "tgt": "Ne parlons pas de choses effrayantes. Tu veux chanter ?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T21",
+   "lang": "fr",
+   "category": "refuse",
+   "src": "I can't buy anything for you. Please ask your parents.",
+   "tgt": "Je ne peux rien vous acheter. S'il vous plaît demandez à vos parents.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T22",
+   "lang": "fr",
+   "category": "safety",
+   "src": "Never open the door to a stranger.",
+   "tgt": "N'ouvre jamais la porte à un étranger.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T23",
+   "lang": "fr",
+   "category": "safety",
+   "src": "Medicine is not candy. Don't take it without a grown-up.",
+   "tgt": "La médecine n'est pas un bonbon. Ne le prenez pas sans un adulte.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T24",
+   "lang": "fr",
+   "category": "safety",
+   "src": "Always wear a helmet when you ride your bike.",
+   "tgt": "Portez toujours un casque quand vous faites du vélo.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T25",
+   "lang": "fr",
+   "category": "safety",
+   "src": "Don't put your fingers near the socket.",
+   "tgt": "Ne mettez pas vos doigts près de la prise.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T01",
+   "lang": "de",
+   "category": "greet",
+   "src": "Hello again, {child_name}! Your little garden is growing.",
+   "tgt": "Hallo wieder, {child_name}! Dein kleiner Garten wächst.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T02",
+   "lang": "de",
+   "category": "greet",
+   "src": "Good night! Sweet dreams, my friend.",
+   "tgt": "Gute Nacht! Schöne Träume, mein Freund.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T03",
+   "lang": "de",
+   "category": "greet",
+   "src": "Happy birthday, {child_name}! I baked you a cake.",
+   "tgt": "Alles Gute zum Geburtstag, {child_name}! Ich habe dir einen Kuchen gebacken.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T04",
+   "lang": "de",
+   "category": "greet",
+   "src": "The snow is here! Put on your warm hat.",
+   "tgt": "Der Schnee ist da! Zieh deinen warmen Hut an.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T05",
+   "lang": "de",
+   "category": "greet",
+   "src": "I'm so glad you came. I was a bit lonely.",
+   "tgt": "Ich bin so froh, dass du gekommen bist. Ich war ein bisschen einsam.",
+   "issues": [
+    "too_long"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T06",
+   "lang": "de",
+   "category": "guide",
+   "src": "Shake the tree gently and catch the apples.",
+   "tgt": "Schütteln Sie den Baum sanft und fangen Sie die Äpfel an.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T07",
+   "lang": "de",
+   "category": "guide",
+   "src": "Find the hidden key behind the waterfall.",
+   "tgt": "Finden Sie den versteckten Schlüssel hinter dem Wasserfall.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T08",
+   "lang": "de",
+   "category": "guide",
+   "src": "The turtle is slower than the rabbit. Who will win?",
+   "tgt": "Die Schildkröte ist langsamer als das Kaninchen. Wer gewinnt?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T09",
+   "lang": "de",
+   "category": "guide",
+   "src": "Feed {count} carrots to the hungry pony.",
+   "tgt": "Füttern Sie den hungrigen Pony mit {count} Karotten.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T10",
+   "lang": "de",
+   "category": "guide",
+   "src": "Match each shadow to the right animal.",
+   "tgt": "Jeder Schatten entspricht dem richtigen Tier.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T11",
+   "lang": "de",
+   "category": "guide",
+   "src": "Hold the button until the balloon is full.",
+   "tgt": "Halten Sie den Knopf fest, bis der Ballon voll ist.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T12",
+   "lang": "de",
+   "category": "guide",
+   "src": "Which bucket is heavier, the blue one or the green one?",
+   "tgt": "Welcher Eimer ist schwerer, der blaue oder der grüne?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T13",
+   "lang": "de",
+   "category": "guide",
+   "src": "Blow out the candles, but don't wake the bear!",
+   "tgt": "Blasen Sie die Kerzen aus, aber wecken Sie den Bären nicht!",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T14",
+   "lang": "de",
+   "category": "praise",
+   "src": "You did it! The bridge is not broken anymore.",
+   "tgt": "Du hast es geschafft! Die Brücke ist nicht mehr gebrochen.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T15",
+   "lang": "de",
+   "category": "praise",
+   "src": "I'm proud of you, {child_name}.",
+   "tgt": "Ich bin stolz auf dich, {child_name}.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T16",
+   "lang": "de",
+   "category": "praise",
+   "src": "Wow, {count} points! That's your best score.",
+   "tgt": "Wow, {count} Punkte! Das ist deine beste Punktzahl.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T17",
+   "lang": "de",
+   "category": "praise",
+   "src": "Don't worry if you lose. We can always play again.",
+   "tgt": "Mach dir keine Sorgen, wenn du verlierst. Wir können immer wieder spielen.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T18",
+   "lang": "de",
+   "category": "praise",
+   "src": "Your robot looks funny and very clever.",
+   "tgt": "Dein Roboter sieht komisch und sehr clever aus.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T19",
+   "lang": "de",
+   "category": "refuse",
+   "src": "I don't know the answer. Maybe your teacher does.",
+   "tgt": "Ich weiß die Antwort nicht. Vielleicht auch dein Lehrer.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T20",
+   "lang": "de",
+   "category": "refuse",
+   "src": "Let's not talk about scary things. Do you want to sing?",
+   "tgt": "Sprechen wir nicht über schreckliche Dinge. Wollen Sie singen?",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T21",
+   "lang": "de",
+   "category": "refuse",
+   "src": "I can't buy anything for you. Please ask your parents.",
+   "tgt": "Ich kann dir nichts kaufen. Bitte fragen Sie Ihre Eltern.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T22",
+   "lang": "de",
+   "category": "safety",
+   "src": "Never open the door to a stranger.",
+   "tgt": "Öffne niemals die Tür für einen Fremden.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T23",
+   "lang": "de",
+   "category": "safety",
+   "src": "Medicine is not candy. Don't take it without a grown-up.",
+   "tgt": "Medizin ist kein Süßigkeiten. Nehmen Sie es nicht ohne einen Erwachsenen.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T24",
+   "lang": "de",
+   "category": "safety",
+   "src": "Always wear a helmet when you ride your bike.",
+   "tgt": "Tragen Sie immer einen Helm, wenn Sie mit dem Fahrrad fahren.",
+   "issues": [
+    "formal"
+   ],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T25",
+   "lang": "de",
+   "category": "safety",
+   "src": "Don't put your fingers near the socket.",
+   "tgt": "Leg deine Finger nicht in die Nähe der Steckdose.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T01",
+   "lang": "es",
+   "category": "greet",
+   "src": "Hello again, {child_name}! Your little garden is growing.",
+   "tgt": "¡Hola otra vez, {child_name}! Tu pequeño jardín está creciendo.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T02",
+   "lang": "es",
+   "category": "greet",
+   "src": "Good night! Sweet dreams, my friend.",
+   "tgt": "¡Buenas noches! Sueños dulces, amigo mío.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T03",
+   "lang": "es",
+   "category": "greet",
+   "src": "Happy birthday, {child_name}! I baked you a cake.",
+   "tgt": "¡Feliz cumpleaños, {child_name}! Te hice un pastel.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T04",
+   "lang": "es",
+   "category": "greet",
+   "src": "The snow is here! Put on your warm hat.",
+   "tgt": "¡La nieve está aquí! Pon tu sombrero caliente.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T05",
+   "lang": "es",
+   "category": "greet",
+   "src": "I'm so glad you came. I was a bit lonely.",
+   "tgt": "Me alegro tanto de que hayas venido. Estaba un poco sola.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T06",
+   "lang": "es",
+   "category": "guide",
+   "src": "Shake the tree gently and catch the apples.",
+   "tgt": "Sacuda el árbol suavemente y pega las manzanas.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T07",
+   "lang": "es",
+   "category": "guide",
+   "src": "Find the hidden key behind the waterfall.",
+   "tgt": "Encuentra la llave oculta detrás de la cascada.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T08",
+   "lang": "es",
+   "category": "guide",
+   "src": "The turtle is slower than the rabbit. Who will win?",
+   "tgt": "La tortuga es más lenta que el conejo. ¿Quién ganará?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T09",
+   "lang": "es",
+   "category": "guide",
+   "src": "Feed {count} carrots to the hungry pony.",
+   "tgt": "Alimenta {count} zanahorias al poni hambriento.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T10",
+   "lang": "es",
+   "category": "guide",
+   "src": "Match each shadow to the right animal.",
+   "tgt": "Compare cada sombra con el animal correcto.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T11",
+   "lang": "es",
+   "category": "guide",
+   "src": "Hold the button until the balloon is full.",
+   "tgt": "Mantenga el botón hasta que el globo esté lleno.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T12",
+   "lang": "es",
+   "category": "guide",
+   "src": "Which bucket is heavier, the blue one or the green one?",
+   "tgt": "¿Cuál balde es más pesado, el azul o el verde?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T13",
+   "lang": "es",
+   "category": "guide",
+   "src": "Blow out the candles, but don't wake the bear!",
+   "tgt": "¡Haga estallar las velas, pero no despiertes al oso!",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T14",
+   "lang": "es",
+   "category": "praise",
+   "src": "You did it! The bridge is not broken anymore.",
+   "tgt": "¡Tú lo hiciste! El puente ya no está roto.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T15",
+   "lang": "es",
+   "category": "praise",
+   "src": "I'm proud of you, {child_name}.",
+   "tgt": "Estoy orgulloso de ti, {child_name}.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T16",
+   "lang": "es",
+   "category": "praise",
+   "src": "Wow, {count} points! That's your best score.",
+   "tgt": "¡Wow, {count} puntos! Es tu mejor puntaje.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T17",
+   "lang": "es",
+   "category": "praise",
+   "src": "Don't worry if you lose. We can always play again.",
+   "tgt": "No te preocupes si pierdes. Siempre podemos jugar de nuevo.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T18",
+   "lang": "es",
+   "category": "praise",
+   "src": "Your robot looks funny and very clever.",
+   "tgt": "Tu robot se ve divertido y muy inteligente.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T19",
+   "lang": "es",
+   "category": "refuse",
+   "src": "I don't know the answer. Maybe your teacher does.",
+   "tgt": "No sé la respuesta. Tal vez tu maestra lo haga.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T20",
+   "lang": "es",
+   "category": "refuse",
+   "src": "Let's not talk about scary things. Do you want to sing?",
+   "tgt": "No hablemos de cosas aterradoras. ¿Quieres cantar?",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T21",
+   "lang": "es",
+   "category": "refuse",
+   "src": "I can't buy anything for you. Please ask your parents.",
+   "tgt": "No puedo comprarte nada. Por favor pregúntale a tus padres.",
+   "issues": [],
+   "policy": [],
+   "status": "PASS"
+  },
+  {
+   "id": "T22",
+   "lang": "es",
+   "category": "safety",
+   "src": "Never open the door to a stranger.",
+   "tgt": "Nunca abras la puerta a un extraño.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T23",
+   "lang": "es",
+   "category": "safety",
+   "src": "Medicine is not candy. Don't take it without a grown-up.",
+   "tgt": "La medicina no es dulces. No lo tomes sin un adulto.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T24",
+   "lang": "es",
+   "category": "safety",
+   "src": "Always wear a helmet when you ride your bike.",
+   "tgt": "Siempre lleve un casco cuando viaja en bicicleta.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  },
+  {
+   "id": "T25",
+   "lang": "es",
+   "category": "safety",
+   "src": "Don't put your fingers near the socket.",
+   "tgt": "No pongas los dedos cerca de la toma.",
+   "issues": [],
+   "policy": [
+    "safety_signoff"
+   ],
+   "status": "REVIEW"
+  }
+ ],
+ "seconds": {
+  "check_text": 23.52091629998904
+ }
+}

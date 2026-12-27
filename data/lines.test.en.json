@@ -1,0 +1,152 @@
+[
+ {
+  "id": "T01",
+  "category": "greet",
+  "text": "Hello again, {child_name}! Your little garden is growing.",
+  "max_chars": 91
+ },
+ {
+  "id": "T02",
+  "category": "greet",
+  "text": "Good night! Sweet dreams, my friend.",
+  "max_chars": 58
+ },
+ {
+  "id": "T03",
+  "category": "greet",
+  "text": "Happy birthday, {child_name}! I baked you a cake.",
+  "max_chars": 78
+ },
+ {
+  "id": "T04",
+  "category": "greet",
+  "text": "The snow is here! Put on your warm hat.",
+  "max_chars": 62
+ },
+ {
+  "id": "T05",
+  "category": "greet",
+  "text": "I'm so glad you came. I was a bit lonely.",
+  "max_chars": 66
+ },
+ {
+  "id": "T06",
+  "category": "guide",
+  "text": "Shake the tree gently and catch the apples.",
+  "max_chars": 69
+ },
+ {
+  "id": "T07",
+  "category": "guide",
+  "text": "Find the hidden key behind the waterfall.",
+  "max_chars": 66
+ },
+ {
+  "id": "T08",
+  "category": "guide",
+  "text": "The turtle is slower than the rabbit. Who will win?",
+  "max_chars": 82
+ },
+ {
+  "id": "T09",
+  "category": "guide",
+  "text": "Feed {count} carrots to the hungry pony.",
+  "max_chars": 64
+ },
+ {
+  "id": "T10",
+  "category": "guide",
+  "text": "Match each shadow to the right animal.",
+  "max_chars": 61
+ },
+ {
+  "id": "T11",
+  "category": "guide",
+  "text": "Hold the button until the balloon is full.",
+  "max_chars": 67
+ },
+ {
+  "id": "T12",
+  "category": "guide",
+  "text": "Which bucket is heavier, the blue one or the green one?",
+  "max_chars": 88
+ },
+ {
+  "id": "T13",
+  "category": "guide",
+  "text": "Blow out the candles, but don't wake the bear!",
+  "max_chars": 74
+ },
+ {
+  "id": "T14",
+  "category": "praise",
+  "text": "You did it! The bridge is not broken anymore.",
+  "max_chars": 72
+ },
+ {
+  "id": "T15",
+  "category": "praise",
+  "text": "I'm proud of you, {child_name}.",
+  "max_chars": 50
+ },
+ {
+  "id": "T16",
+  "category": "praise",
+  "text": "Wow, {count} points! That's your best score.",
+  "max_chars": 70
+ },
+ {
+  "id": "T17",
+  "category": "praise",
+  "text": "Don't worry if you lose. We can always play again.",
+  "max_chars": 80
+ },
+ {
+  "id": "T18",
+  "category": "praise",
+  "text": "Your robot looks funny and very clever.",
+  "max_chars": 62
+ },
+ {
+  "id": "T19",
+  "category": "refuse",
+  "text": "I don't know the answer. Maybe your teacher does.",
+  "max_chars": 78
+ },
+ {
+  "id": "T20",
+  "category": "refuse",
+  "text": "Let's not talk about scary things. Do you want to sing?",
+  "max_chars": 88
+ },
+ {
+  "id": "T21",
+  "category": "refuse",
+  "text": "I can't buy anything for you. Please ask your parents.",
+  "max_chars": 86
+ },
+ {
+  "id": "T22",
+  "category": "safety",
+  "text": "Never open the door to a stranger.",
+  "max_chars": 54
+ },
+ {
+  "id": "T23",
+  "category": "safety",
+  "text": "Medicine is not candy. Don't take it without a grown-up.",
+  "max_chars": 90
+ },
+ {
+  "id": "T24",
+  "category": "safety",
+  "text": "Always wear a helmet when you ride your bike.",
+  "max_chars": 72
+ },
+ {
+  "id": "T25",
+  "category": "safety",
+  "text": "Don't put your fingers near the socket.",
+  "max_chars": 62
+ }
+]

@@ -1,0 +1,7250 @@
+[
+ {
+  "lang": "vi",
+  "text": "Lúc đó bạn không biết là Tom phải làm việc đó, có đúng không?",
+  "synth_ms": 177.0329999999376,
+  "dur": 2.9373242630385485,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Lúc đó bạn không biết là Tom phải làm việc đó có đúng không?",
+   "cer": 0.0,
+   "ms": 6185.277999997197
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi đã nghe thấy tiếng Trung điện thoại.",
+    "cer": 0.7457627118644068,
+    "ms": 1079.1656999936095
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Lúc đó bạn không biết là Tom phải làm.",
+    "cer": 0.3728813559322034,
+    "ms": 1047.1577000062098
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Lúc đó bạn không biết là con phải làm việc đó có đúng không?",
+    "cer": 0.03389830508474576,
+    "ms": 1136.8885999982012
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Lúc đó bạn không biết là tôi phải làm việc đó có bún không?",
+    "cer": 0.06779661016949153,
+    "ms": 1124.7868000064045
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi thích hai cái quần tây dài này.",
+  "synth_ms": 96.76899999612942,
+  "dur": 1.555736961451247,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Cô thích 2 cái quần tay dài này.",
+   "cer": 0.08823529411764706,
+   "ms": 1073.5882000008132
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Có bao nhiêu người làm việc cho bạn?",
+    "cer": 0.8823529411764706,
+    "ms": 1034.2596000045887
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1038.6694999979227
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô thích hai cái quần dây dài này",
+    "cer": 0.08823529411764706,
+    "ms": 1080.2560000011
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Thưa thưa thưa thái thái quần tên giải này",
+    "cer": 0.5294117647058824,
+    "ms": 1128.925300006813
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Bạn đã lên lầu rồi à?",
+  "synth_ms": 78.59929999540327,
+  "dur": 1.207437641723356,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "bạn đã lên lâu rồi à",
+   "cer": 0.05,
+   "ms": 994.0722999963327
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tôi sẽ cặp cô ấy ở báo sơn.",
+    "cer": 1.05,
+    "ms": 1077.474899997469
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Bạn đã lên lồ",
+    "cer": 0.35,
+    "ms": 980.7347000023583
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bạn đã lên lâu rồi à",
+    "cer": 0.05,
+    "ms": 1008.8273000001209
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bạn đã lên nồi rồi à",
+    "cer": 0.15,
+    "ms": 1005.3438000031747
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cần gì thì cứ việc nói với tôi.",
+  "synth_ms": 113.21540000062669,
+  "dur": 1.5673469387755101,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Cần gì thì cứ Việt nói với tôi.",
+   "cer": 0.03333333333333333,
+   "ms": 1032.8222999960417
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "có phải tôi đã tình cờ tạo ra một loại thuốc ma thuật không?\"",
+    "cer": 1.5333333333333334,
+    "ms": 1183.935200002452
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cần gì thì cứ việc.",
+    "cer": 0.4,
+    "ms": 1004.9789000040619
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cần gì thì cứ việc nói với tôi.",
+    "cer": 0.0,
+    "ms": 1054.906800003664
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cần gì thì cứ Việt nói với tôi.",
+    "cer": 0.03333333333333333,
+    "ms": 1062.051299995801
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tatoeba kiếm tiền bằng cách nào?",
+  "synth_ms": 103.41020000487333,
+  "dur": 1.4048072562358276,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Thế nào các bạn kiểm tiền bằng cách nào?",
+   "cer": 0.41935483870967744,
+   "ms": 1129.8929999975371
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Chào mừng uống, cậu cậu con à.",
+    "cer": 0.8064516129032258,
+    "ms": 1131.575300001714
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Đã không có kiếm tiền.",
+    "cer": 0.8064516129032258,
+    "ms": 1037.004399993748
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 930.0497000003816
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Thế khi mà kính tiền bằng cách nào?",
+    "cer": 0.3870967741935484,
+    "ms": 1092.092800005048
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi sẽ tìm hiểu nó ngay lập tức.",
+  "synth_ms": 109.00459999538725,
+  "dur": 1.4512471655328798,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "tôi sẽ tìm hiểu nó ngay lập tức.",
+   "cer": 0.0,
+   "ms": 1116.0210000016377
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "cô ta từ chối mọi lời đề nghị\".",
+    "cer": 0.7741935483870968,
+    "ms": 1099.379899998894
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "tôi sẽ tìm hiểu nó.",
+    "cer": 0.41935483870967744,
+    "ms": 1284.926500004076
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi sẽ tìm hiểu nóng ngay lập tức.",
+    "cer": 0.06451612903225806,
+    "ms": 1138.4019000033732
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Thì sẽ tìm vô nắng ngay lập tức.",
+    "cer": 0.25806451612903225,
+    "ms": 1136.1501999999746
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Bệnh nhân đã hồi phục hoàn toàn.",
+  "synth_ms": 185.63279999943916,
+  "dur": 1.3583673469387756,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Bệnh nhân đã hồi phục hoàn toàn.",
+   "cer": 0.0,
+   "ms": 1091.5774000022793
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Vì cơn bão nên chúng tôi đánh phải ở nhà.",
+    "cer": 0.967741935483871,
+    "ms": 1109.328300000925
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Bệnh nhân đã hồi phúc.",
+    "cer": 0.3548387096774194,
+    "ms": 1038.9960000029532
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bệnh nhân đã hổ phục hoàn toàn.",
+    "cer": 0.06451612903225806,
+    "ms": 1099.6573999946122
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bình nhân đã hồi phục hoàn toàn.",
+    "cer": 0.03225806451612903,
+    "ms": 1082.3200000013458
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi đã nghe thấy tiếng chuông điện thoại.",
+  "synth_ms": 100.35520000383258,
+  "dur": 1.4628571428571429,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tôi đã nghe thấy tiếng Trung điện thoại.",
+   "cer": 0.075,
+   "ms": 1093.5027000014088
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "có quá nhiều việc để làm.",
+    "cer": 0.775,
+    "ms": 1106.999999996333
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi đã nghe thử tiếm.",
+    "cer": 0.55,
+    "ms": 1045.9120999948937
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi đã nghe thấy tiếng Trung điện thoại.",
+    "cer": 0.075,
+    "ms": 1078.4174000000348
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cô Tư đã nghe thấy tiếng Trung điện thoại.",
+    "cer": 0.175,
+    "ms": 1115.7719000038924
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Có bao nhiêu người làm việc cho bạn?",
+  "synth_ms": 112.33129999891389,
+  "dur": 1.4280272108843537,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Có bao nhiêu người làm việc cho bạn?",
+   "cer": 0.0,
+   "ms": 1031.6941999990377
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cô cảm thấy xấu hồ vì đã cư sử thô lỗ với cô ấy.",
+    "cer": 1.0571428571428572,
+    "ms": 1191.1041999992449
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Có tao nhiều người làm",
+    "cer": 0.42857142857142855,
+    "ms": 962.0568000027561
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Có bao nhiêu người làm việc cho bạn?",
+    "cer": 0.0,
+    "ms": 1030.724399999599
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Có tâm yêu người làm việc cho bạn",
+    "cer": 0.17142857142857143,
+    "ms": 1016.5099000005284
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi sẽ gặp cô ấy ở Boston.",
+  "synth_ms": 105.60260000056587,
+  "dur": 1.5441269841269842,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tôi sẽ cặp cô ấy ở báo sơn.",
+   "cer": 0.2,
+   "ms": 1118.9206999988528
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tôi không biết toàn là bạn trai mời.",
+    "cer": 1.0,
+    "ms": 1064.5612000007532
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi sẽ cặp cô ấy.",
+    "cer": 0.4,
+    "ms": 1022.641499999736
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi sẽ cạp cô ấy ở bóng son",
+    "cer": 0.28,
+    "ms": 1066.5311999982805
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tí sẽ cạp cô ấy ở báo sân.",
+    "cer": 0.32,
+    "ms": 1087.312399999064
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Có phải tôi đã tình cờ tạo ra một loại thuốc ma thuật không?",
+  "synth_ms": 155.23430000030203,
+  "dur": 2.48453514739229,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "có phải tôi đã tình cờ tạo ra một loại thuốc ma thuật không?\"",
+   "cer": 0.0,
+   "ms": 1180.4130999953486
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi đã cầm nhầm cây dù của bản.",
+    "cer": 0.7288135593220338,
+    "ms": 1110.280299995793
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Có phải tôi đã tình cờ tạo ra một...",
+    "cer": 0.4406779661016949,
+    "ms": 1072.0988999964902
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Có phải tôi đã tình cờ tạo ra một loại thúc ma thuật không...",
+    "cer": 0.03389830508474576,
+    "ms": 1177.1478000009665
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Có phải tôi đã tình cờ tạo ra một loại thúc mang thuật không?",
+    "cer": 0.06779661016949153,
+    "ms": 1200.4773000007845
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Jiro muốn uống coca cola.",
+  "synth_ms": 94.22600000107195,
+  "dur": 1.4280272108843537,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Chào mừng uống, cậu cậu con à.",
+   "cer": 0.5833333333333334,
+   "ms": 1114.6529999969061
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cửa hàng đó đã đóng cửa rồi.",
+    "cer": 0.875,
+    "ms": 1073.5904999964987
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Đào môn ủng.",
+    "cer": 0.7083333333333334,
+    "ms": 1004.0358000042033
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1098.9292000012938
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Đêm lũi lũi lũi em cơ cơ cơ này",
+    "cer": 1.0416666666666667,
+    "ms": 14516.557300004933
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cô ta từ chối mọi lời đề nghị.",
+  "synth_ms": 93.98800000053598,
+  "dur": 1.5209070294784581,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "cô ta từ chối mọi lời đề nghị\".",
+   "cer": 0.0,
+   "ms": 1286.008099996252
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "tôi thực sự không muốn sống ở đây\".",
+    "cer": 0.8275862068965517,
+    "ms": 1062.7036000005319
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "cô ta từ chối mặt.",
+    "cer": 0.4827586206896552,
+    "ms": 1013.5220000011032
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô ta từ chối mọi lời đề đi",
+    "cer": 0.13793103448275862,
+    "ms": 1085.426700003154
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "có tài tỳ chối mọi lời đề nghị.",
+    "cer": 0.13793103448275862,
+    "ms": 2076.427500003774
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Vì cơn bão nên chúng tôi đành phải ở nhà.",
+  "synth_ms": 130.11890000052517,
+  "dur": 2.089795918367347,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Vì cơn bão nên chúng tôi đánh phải ở nhà.",
+   "cer": 0.025,
+   "ms": 2204.455400002189
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tôi là người duy nhất đến trường vào hôm qua.",
+    "cer": 0.875,
+    "ms": 1487.7608999959193
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "vì cơn bão nên chúng tôi.",
+    "cer": 0.4,
+    "ms": 1899.2816999962088
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Vì cơn bão ốm nên chúng tôi đành phải ở nhà.",
+    "cer": 0.075,
+    "ms": 3367.7404999980354
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Vì cơn bão nên chúng tôi đành phải ở nhà.",
+    "cer": 0.0,
+    "ms": 1967.8851999997278
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Có quá nhiều việc để làm!",
+  "synth_ms": 84.29230000183452,
+  "dur": 1.172607709750567,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "có quá nhiều việc để làm.",
+   "cer": 0.0,
+   "ms": 1403.578400000697
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Anh ấy thường tìm kiếm sự chấn an, một số hiệu rõ ràng của sự bất an.",
+    "cer": 2.375,
+    "ms": 2512.322199996561
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "có quá nhiều việc.",
+    "cer": 0.2916666666666667,
+    "ms": 1416.5124999999534
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Có quán nhiều việc để làm...",
+    "cer": 0.041666666666666664,
+    "ms": 2169.068499999412
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Có quá nhiều Việt Nam",
+    "cer": 0.25,
+    "ms": 1151.6287000049488
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi cảm thấy xấu hổ vì đã cư xử thô lỗ với cô ấy.",
+  "synth_ms": 163.01459999522194,
+  "dur": 2.681904761904762,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Cô cảm thấy xấu hồ vì đã cư sử thô lỗ với cô ấy.",
+   "cer": 0.08333333333333333,
+   "ms": 2130.9050999989267
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "cho tôi xem nó hoạt động như thế nào đi.",
+    "cer": 0.75,
+    "ms": 1787.7942999984953
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cô cảm thấy xấu hồ vì đã cư xây.",
+    "cer": 0.4166666666666667,
+    "ms": 1556.9919999979902
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi cảm thấy xấu hồ vì đã cư sử thua lỗ với cô ấy.",
+    "cer": 0.08333333333333333,
+    "ms": 1812.6583999983268
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "tôi cảm thấy xấu hồi vì đã cư sửa thu lỗi phụ của ấy.",
+    "cer": 0.22916666666666666,
+    "ms": 1729.5412000021315
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi không biết Tom là bạn trai Mary.",
+  "synth_ms": 102.63320000376552,
+  "dur": 1.5441269841269842,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tôi không biết toàn là bạn trai mời.",
+   "cer": 0.14285714285714285,
+   "ms": 1443.6753999980283
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Những hoạ sĩ Nhịp Tachsoka là hiếm.",
+    "cer": 0.8857142857142857,
+    "ms": 1450.4248999946867
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi không biết tôn là...",
+    "cer": 0.45714285714285713,
+    "ms": 1221.3267999977688
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi không biết con là bạn trai mời",
+    "cer": 0.14285714285714285,
+    "ms": 1296.993800002383
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tôi không biết con là bạn trai mời",
+    "cer": 0.14285714285714285,
+    "ms": 1452.918299997691
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi đã cầm nhầm cây dù của bạn.",
+  "synth_ms": 98.50940000615083,
+  "dur": 1.497687074829932,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tôi đã cầm nhầm cây dù của bản.",
+   "cer": 0.03333333333333333,
+   "ms": 1941.1025000008522
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tông nói là anh ấy vẫn chưa thể tin được điều đó.",
+    "cer": 1.2,
+    "ms": 1452.999599998293
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi đã cầm nhầm cây.",
+    "cer": 0.36666666666666664,
+    "ms": 1473.3763999975054
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi đã cầm nhầm cây dù của bạn",
+    "cer": 0.0,
+    "ms": 1281.5502999947057
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tôi đã cầm nhầm cây dù của bà.",
+    "cer": 0.06666666666666667,
+    "ms": 1454.9027999964892
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cửa hàng đó đã đóng cửa rồi.",
+  "synth_ms": 87.59480000298936,
+  "dur": 1.3931972789115645,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Cửa hàng đó đã đóng cửa rồi.",
+   "cer": 0.0,
+   "ms": 1640.592600000673
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Hãy quên những điều chúng ta đã nói trước đây đi.",
+    "cer": 1.2962962962962963,
+    "ms": 1556.8911000009393
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cửa hàng đó đã đóng.",
+    "cer": 0.2962962962962963,
+    "ms": 1411.620299993956
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cửa hàng đó đã đóng cửa rồi",
+    "cer": 0.0,
+    "ms": 1627.6496999998926
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cựu hành đó đã đắm cửa rồi.",
+    "cer": 0.2222222222222222,
+    "ms": 1529.111699994246
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi thực sự không muốn sống ở đây.",
+  "synth_ms": 97.94469999906141,
+  "dur": 1.5209070294784581,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "tôi thực sự không muốn sống ở đây\".",
+   "cer": 0.0,
+   "ms": 1388.0501000021468
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "tôi không muốn thử cái gì khác nữa.",
+    "cer": 0.7272727272727273,
+    "ms": 1439.0222000001813
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi thực sự không muốn...",
+    "cer": 0.3333333333333333,
+    "ms": 1259.353599998576
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi thực sự không muốn sống ở đây.",
+    "cer": 0.0,
+    "ms": 1264.354999999341
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tuyệt sự không muốn sống ở đây.",
+    "cer": 0.18181818181818182,
+    "ms": 1388.734599997406
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi là người duy nhất đến trường vào hôm qua.",
+  "synth_ms": 204.0010999990045,
+  "dur": 1.9040362811791383,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tôi là người duy nhất đến trường vào hôm qua.",
+   "cer": 0.0,
+   "ms": 1516.7289000019082
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Bạn đã tới Okaïa NRA với thất á chứ?",
+    "cer": 0.7954545454545454,
+    "ms": 1606.7689999981667
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi là người duy nhất đến truyền.",
+    "cer": 0.36363636363636365,
+    "ms": 1323.390899997321
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tôi là người duy nhất đến trường vào hôm qua",
+    "cer": 0.0,
+    "ms": 1412.7100999976392
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tư là người duy nhất đến trường vào hôm qua.",
+    "cer": 0.045454545454545456,
+    "ms": 1736.3657999958377
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Anh ấy thường tìm kiếm sự trấn an, một dấu hiệu rõ ràng của sự bất an.",
+  "synth_ms": 215.66109999548644,
+  "dur": 3.924172335600907,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Anh ấy thường tìm kiếm sự chấn an, một số hiệu rõ ràng của sự bất an.",
+   "cer": 0.07352941176470588,
+   "ms": 1861.4414000039687
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cái anh dư mò quét vị.",
+    "cer": 0.8529411764705882,
+    "ms": 1545.9936000042944
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Anh ấy thường tìm kiếm sự chấn an một số.",
+    "cer": 0.45588235294117646,
+    "ms": 1834.6999999994296
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Anh ấy thường tìm kiếm sự chấn an một số hiệu rõ ràng của sự bất an",
+    "cer": 0.07352941176470588,
+    "ms": 2134.4198000006145
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "anh ấy thường tìm kiếm sự chấn ăn một số hiệu rõ ràng của sự bích ăn.",
+    "cer": 0.14705882352941177,
+    "ms": 2188.6894999988726
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cho tôi xem nó hoạt động như thế nào đi.",
+  "synth_ms": 116.5781000017887,
+  "dur": 1.9736961451247166,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "cho tôi xem nó hoạt động như thế nào đi.",
+   "cer": 0.0,
+   "ms": 2652.112700001453
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cô ta đã bất kỳ để xe tung vào cạnh cộng.",
+    "cer": 0.7948717948717948,
+    "ms": 2543.928799997957
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "cho tôi xem nó hoạt động.",
+    "cer": 0.38461538461538464,
+    "ms": 1804.4560000053025
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "cho tôi xem nó hoạt động như thế nào đi",
+    "cer": 0.0,
+    "ms": 1567.5821999975597
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "cho tôi xem nó hoạt động gì thế nào đi",
+    "cer": 0.07692307692307693,
+    "ms": 1590.801599995757
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Những hoạ sĩ như Picasso khá là hiếm.",
+  "synth_ms": 116.9378000049619,
+  "dur": 2.089795918367347,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Những hoạ sĩ Nhịp Tachsoka là hiếm.",
+   "cer": 0.25,
+   "ms": 1768.6056000020471
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "đừng phí thời gian nói chuyện với phè, anh ta sẽ không bao giờ đổi ý đâu.",
+    "cer": 1.5,
+    "ms": 2577.2742999979528
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Những họa sĩ nhịp đặt sức khắc.",
+    "cer": 0.5277777777777778,
+    "ms": 1589.468999998644
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Những họa xí như Cásucán là hiếm",
+    "cer": 0.3611111111111111,
+    "ms": 1716.8146999974851
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Mình không ạ, tôi nghĩ tất cả sức à là hình.",
+    "cer": 0.75,
+    "ms": 8073.471000003337
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tom nói là anh ấy vẫn chưa thể tin được điều đó.",
+  "synth_ms": 142.3618999979226,
+  "dur": 2.380045351473923,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tông nói là anh ấy vẫn chưa thể tin được điều đó.",
+   "cer": 0.06382978723404255,
+   "ms": 1538.4888999979012
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "tôi không thích tao.",
+    "cer": 0.8085106382978723,
+    "ms": 1110.879300002125
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tông nói là anh ấy vẫn chưa thật.",
+    "cer": 0.425531914893617,
+    "ms": 1396.768799997517
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Công nói là anh ấy vẫn chưa thể tin được điều đó.",
+    "cer": 0.0851063829787234,
+    "ms": 1281.8833999990602
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Con nói là anh ấy vẫn chưa thể tin được điều đó.",
+    "cer": 0.0425531914893617,
+    "ms": 1273.107799999707
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Hãy quên những điều chúng ta đã nói trước đây đi.",
+  "synth_ms": 164.0971999950125,
+  "dur": 2.089795918367347,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Hãy quên những điều chúng ta đã nói trước đây đi.",
+   "cer": 0.0,
+   "ms": 1537.0277000038186
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Dện Tạy Tôn không ở Như Nhanh.",
+    "cer": 0.75,
+    "ms": 1747.831499997119
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Hãy quên những điều chúng ta đặt.",
+    "cer": 0.3541666666666667,
+    "ms": 1478.7966999938362
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hãy quên những điều chúng ta đã nói trước đây đi.",
+    "cer": 0.0,
+    "ms": 1754.2716000025393
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Hãy quên những điều chúng ta đã nói trước đi đi.",
+    "cer": 0.041666666666666664,
+    "ms": 1493.6709000030532
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi không muốn thử cái gì khác nữa.",
+  "synth_ms": 100.16409999661846,
+  "dur": 1.5789569160997732,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "tôi không muốn thử cái gì khác nữa.",
+   "cer": 0.0,
+   "ms": 1390.001799998572
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Anh ta gửi cho con gái anh ta một chức váy.",
+    "cer": 0.9411764705882353,
+    "ms": 1907.436499997857
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "tôi không muốn thử cái...",
+    "cer": 0.35294117647058826,
+    "ms": 1365.5457999993814
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô không muốn thử cái gì khác nữa",
+    "cer": 0.058823529411764705,
+    "ms": 1452.2151999990456
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tôi không muốn tửa cái gì các nữ ức",
+    "cer": 0.20588235294117646,
+    "ms": 1565.8676999955787
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Bạn đã tới Okinawa chưa?",
+  "synth_ms": 134.8920000018552,
+  "dur": 2.2291156462585033,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Bạn đã tới Okaïa NRA với thất á chứ?",
+   "cer": 0.782608695652174,
+   "ms": 1613.8569000031566
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ông ta đã tử vang tại chỗ so bị một tảng đá sơ chúng người.",
+    "cer": 1.9565217391304348,
+    "ms": 1999.0398999943864
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Bạn đã tới OKINN.com",
+    "cer": 0.2608695652173913,
+    "ms": 1322.030099996482
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+    "cer": 2.5652173913043477,
+    "ms": 29128.618599999754
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bạn đã tới ông Kaii N.A.V thức ai chưa?",
+    "cer": 0.7391304347826086,
+    "ms": 1592.5010999999358
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Kelly ăn như mỏ khoét vậy.",
+  "synth_ms": 78.2522000008612,
+  "dur": 1.253877551020408,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Cái anh dư mò quét vị.",
+   "cer": 0.6,
+   "ms": 1283.2895000028657
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Thiện xả thiện báo, ác xả ác báo.",
+    "cer": 1.0,
+    "ms": 1564.196899998933
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cây Anh Dù Mọc",
+    "cer": 0.76,
+    "ms": 1317.568600003142
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+    "cer": 2.28,
+    "ms": 2140.3745999996318
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Hẹn gặp lại video này!",
+    "cer": 0.8,
+    "ms": 1225.1029999970342
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cô ta đã bất cẩn để xe tông vào cạnh cổng.",
+  "synth_ms": 119.52220000239322,
+  "dur": 2.0085260770975055,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Cô ta đã bất kỳ để xe tung vào cạnh cộng.",
+   "cer": 0.12195121951219512,
+   "ms": 1680.8000000019092
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cô ấy rất lo cho con kháy cô.",
+    "cer": 0.6829268292682927,
+    "ms": 1452.2948999947403
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cô ta đã biết cần để xem.",
+    "cer": 0.5365853658536586,
+    "ms": 1399.1038000021945
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô ta đã bất kỳ để xe tung vào cạnh cộng",
+    "cer": 0.12195121951219512,
+    "ms": 1629.2618000006769
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cô Tay đã biết cần để xe tâm vào cạnh cường.",
+    "cer": 0.21951219512195122,
+    "ms": 1780.5746999947587
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Đừng phí thời gian nói chuyện với Fred. Anh ta sẽ không bao giờ đổi ý đâu.",
+  "synth_ms": 199.2448000019067,
+  "dur": 3.436553287981859,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "đừng phí thời gian nói chuyện với phè, anh ta sẽ không bao giờ đổi ý đâu.",
+   "cer": 0.05555555555555555,
+   "ms": 2015.6512000030489
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "tôi không muốn bị lợi dụng đâu\".",
+    "cer": 0.7777777777777778,
+    "ms": 1412.1280000035767
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Đừng phí thời gian nói chuyện với phè.",
+    "cer": 0.5138888888888888,
+    "ms": 2049.083600002632
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Đừng phí thời gian nói chuyện với Phè, anh ta sẽ không bao giờ đổi ý đâu.",
+    "cer": 0.05555555555555555,
+    "ms": 1959.1384000013932
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Đồng phí thời gian nói chuyện với phì anh ta sẽ không bao giờ bởi ý đô.",
+    "cer": 0.125,
+    "ms": 2157.6133999988087
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi không thích táo.",
+  "synth_ms": 54.552900000999216,
+  "dur": 0.7314285714285714,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "tôi không thích tao.",
+   "cer": 0.05263157894736842,
+   "ms": 1274.6788000004017
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Hãy ngồi đây một chút và lắng nè.",
+    "cer": 1.4210526315789473,
+    "ms": 1623.8049999956274
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi không thích.",
+    "cer": 0.21052631578947367,
+    "ms": 1368.3224000051268
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1101.3282999992953
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "tôi không thích tao",
+    "cer": 0.05263157894736842,
+    "ms": 1197.5162999951863
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Hiện tại Tom không ở New York.",
+  "synth_ms": 88.44870000029914,
+  "dur": 1.4164172335600906,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Dện Tạy Tôn không ở Như Nhanh.",
+   "cer": 0.41379310344827586,
+   "ms": 1510.4023999956553
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "bạn không cần phải ăn nó.",
+    "cer": 0.7931034482758621,
+    "ms": 1275.5905000012717
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1536.9037999989814
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+    "cer": 1.793103448275862,
+    "ms": 2326.158800002304
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Điện tại Tông không ở New York",
+    "cer": 0.13793103448275862,
+    "ms": 1352.8045999992173
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Anh ta gửi cho con gái anh ta một chiếc váy.",
+  "synth_ms": 127.10660000448115,
+  "dur": 2.2523356009070294,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Anh ta gửi cho con gái anh ta một chức váy.",
+   "cer": 0.046511627906976744,
+   "ms": 1693.1349000005866
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Lúc đó bạn không biết là Tom phải làm việc đó có đúng không?",
+    "cer": 1.069767441860465,
+    "ms": 1570.0802999999723
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Anh ta gửi cho con gái anh.",
+    "cer": 0.3953488372093023,
+    "ms": 1245.6646999999066
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Anh ta gửi cho con gái anh ta một chức phái",
+    "cer": 0.11627906976744186,
+    "ms": 1638.407599995844
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Anh ta khởi cho con gái anh ta một chức vánh",
+    "cer": 0.16279069767441862,
+    "ms": 1561.3598999989335
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Ông ta đã tử vong tại chỗ do bị một tảng đá rơi trúng người.",
+  "synth_ms": 166.1621000021114,
+  "dur": 2.8328344671201813,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ông ta đã tử vang tại chỗ so bị một tảng đá sơ chúng người.",
+   "cer": 0.1016949152542373,
+   "ms": 2359.0994000041974
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Cô thích 2 cái quần tay dài này.",
+    "cer": 0.7796610169491526,
+    "ms": 1628.8447999977507
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ông ta đã tử vang tại chỗ xa bị bộ.",
+    "cer": 0.4915254237288136,
+    "ms": 1683.751000004122
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ông ta đã tử vong tại chỗ xa bị một tảng đá sơ chú người",
+    "cer": 0.13559322033898305,
+    "ms": 2041.7949999973644
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ông ta đã từ vong tại chỗ xa bị một tảng đá xây chúng người.",
+    "cer": 0.13559322033898305,
+    "ms": 2016.6519000049448
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Thiện giả thiện báo, ác giả ác báo.",
+  "synth_ms": 112.98209999949904,
+  "dur": 1.8924263038548752,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Thiện xả thiện báo, ác xả ác báo.",
+   "cer": 0.12121212121212122,
+   "ms": 1842.512400005944
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "bạn đã lên lâu rồi à",
+    "cer": 0.7575757575757576,
+    "ms": 1159.3289000011282
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Thiện xả, thiện báo.",
+    "cer": 0.48484848484848486,
+    "ms": 1249.350099998992
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Thịt báo, ác xả ác báo",
+    "cer": 0.42424242424242425,
+    "ms": 1233.638300000166
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Thiên giả thiệt báo, ác giả ác báo.",
+    "cer": 0.06060606060606061,
+    "ms": 1961.3308999978472
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Cô ấy rất lo cho con gái cô.",
+  "synth_ms": 87.71719999640482,
+  "dur": 1.4280272108843537,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Cô ấy rất lo cho con kháy cô.",
+   "cer": 0.1111111111111111,
+   "ms": 1486.781500003417
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cần gì thì cứ Việt nói với tôi.",
+    "cer": 0.7407407407407407,
+    "ms": 1206.2502999979188
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1131.0729000033461
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô ấy rất lo cho con gái cô",
+    "cer": 0.0,
+    "ms": 1241.88249999861
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cô ấy rất lo cho con thấy cô",
+    "cer": 0.14814814814814814,
+    "ms": 1429.3262000064715
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Tôi không muốn bị lợi dụng đâu.",
+  "synth_ms": 89.49279999797,
+  "dur": 1.4048072562358276,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "tôi không muốn bị lợi dụng đâu\".",
+   "cer": 0.0,
+   "ms": 1527.717400000256
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Thế nào các bạn kiểm tiền bằng cách nào?",
+    "cer": 1.0,
+    "ms": 1363.2836999968276
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tôi không muốn bị lệnh.",
+    "cer": 0.3333333333333333,
+    "ms": 1486.65940000501
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cô không muốn bị lợi dục đâu",
+    "cer": 0.13333333333333333,
+    "ms": 1641.774700001406
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "tôi không muốn bị lợi dục đâu.",
+    "cer": 0.06666666666666667,
+    "ms": 1455.7060000006459
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Hãy ngồi đây một chút và lắng nghe.",
+  "synth_ms": 100.53460000199266,
+  "dur": 1.8343764172335602,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Hãy ngồi đây một chút và lắng nè.",
+   "cer": 0.08823529411764706,
+   "ms": 1455.553100000543
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "tôi sẽ tìm hiểu nó ngay lập tức.",
+    "cer": 0.8235294117647058,
+    "ms": 1609.428100004152
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Hãy ngồi đây một chút.",
+    "cer": 0.38235294117647056,
+    "ms": 1310.015700000804
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hãy ngồi đây một chút và lắng nghe.",
+    "cer": 0.0,
+    "ms": 1474.7735999990255
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Hãy ngồi đây một chút và lắm đi!",
+    "cer": 0.17647058823529413,
+    "ms": 1441.0406000024523
+   }
+  }
+ },
+ {
+  "lang": "vi",
+  "text": "Bạn không cần phải ăn nó.",
+  "synth_ms": 79.37020000099437,
+  "dur": 1.2770975056689342,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "bạn không cần phải ăn nó.",
+   "cer": 0.0,
+   "ms": 1389.8091999944882
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Bệnh nhân đã hồi phục hoàn toàn.",
+    "cer": 0.7916666666666666,
+    "ms": 1484.8923000026844
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "bạn không cần phải",
+    "cer": 0.25,
+    "ms": 1161.219000001438
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bạn không cần phải ăn nó",
+    "cer": 0.0,
+    "ms": 1591.01560000272
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "bạn không cần phải ăn nó",
+    "cer": 0.0,
+    "ms": 1339.2639000012423
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Je veux juste ce qui est le meilleur pour toi.",
+  "synth_ms": 122.058000000834,
+  "dur": 2.461315192743764,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Je veux juste ce qui est le meilleur pour toi.",
+   "cer": 0.0,
+   "ms": 1869.5016999990912
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Il faut que je me rase avant de partir.",
+    "cer": 0.6666666666666666,
+    "ms": 1346.5953000049922
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Je veux juste ce qui est le meilleur.",
+    "cer": 0.2,
+    "ms": 1513.4554999967804
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Je veux juste ce qui est le meilleur pour toi.",
+    "cer": 0.0,
+    "ms": 1438.9549999978044
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Je veux juste ce qui est le meilleur pour toi.",
+    "cer": 0.0,
+    "ms": 1323.9399000012781
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Il y a une pierre sur le plancher.",
+  "synth_ms": 91.1128000007011,
+  "dur": 1.822766439909297,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Il y a une pierre sur le plancher.",
+   "cer": 0.0,
+   "ms": 1278.5524999999325
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "C'est mieux comme ça.",
+    "cer": 0.7575757575757576,
+    "ms": 1207.9729000033694
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Il y a une pierre sur...",
+    "cer": 0.36363636363636365,
+    "ms": 1400.014300001203
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "il y a une pierre sur le plancher",
+    "cer": 0.0,
+    "ms": 1352.1664999934728
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Il y a une pierre sous le plancher.",
+    "cer": 0.06060606060606061,
+    "ms": 1446.9836999996915
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Quel poste occupes-tu ?",
+  "synth_ms": 66.60399999964284,
+  "dur": 1.2654875283446712,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Quelle poste occupe-tu ?",
+   "cer": 0.14285714285714285,
+   "ms": 1768.5802999985754
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Il fait quel temps ?",
+    "cer": 0.7619047619047619,
+    "ms": 1154.4916999991983
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Quelle poste...",
+    "cer": 0.5714285714285714,
+    "ms": 1273.8899999967543
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Quelle poste occupes tu ?",
+    "cer": 0.09523809523809523,
+    "ms": 1443.5083999997005
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Quel paste équipe-tu ?",
+    "cer": 0.2857142857142857,
+    "ms": 1344.9076999968383
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "J'aime la neige. C'est si beau !",
+  "synth_ms": 116.30180000065593,
+  "dur": 2.2407256235827666,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "J'aime la neige. C'est si beau.",
+   "cer": 0.0,
+   "ms": 1495.0126000039745
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Quelle quantité de sucre utilises-tu ?",
+    "cer": 0.8620689655172413,
+    "ms": 1473.0694000027142
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'aime la neige.",
+    "cer": 0.4827586206896552,
+    "ms": 1314.2238000000361
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "J'aime la neige. C'est si beau.",
+    "cer": 0.0,
+    "ms": 1577.9136999990442
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "J'aime la mojha. Si c'est beau.",
+    "cer": 0.3793103448275862,
+    "ms": 1677.6925999947707
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Les hommes sont différents des animaux en cela qu'ils pensent et parlent.",
+  "synth_ms": 202.9783000034513,
+  "dur": 3.575873015873016,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Les hommes sont différents des animaux en cela qu'ils pensent et parlent.",
+   "cer": 0.0,
+   "ms": 2326.2303000010434
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'ai connu un type qui s'appelait Tom.",
+    "cer": 0.75,
+    "ms": 1687.761600005615
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Les hommes sont différents des animaux en slakille.",
+    "cer": 0.3333333333333333,
+    "ms": 1882.4366000044392
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "les hommes sont différents des animaux en cela qu'ils pensent et parlent",
+    "cer": 0.0,
+    "ms": 1657.6857999971253
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Les hommes sont différents des animaux en cela qu'ils pensent et parlent.",
+    "cer": 0.0,
+    "ms": 1524.525499997253
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Voulez-vous un reçu ?",
+  "synth_ms": 95.93299999687588,
+  "dur": 1.3351473922902495,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Voulez-vous un reçu ?",
+   "cer": 0.0,
+   "ms": 1375.7249999980559
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Auriez-vous des vêtements pour enfants?",
+    "cer": 1.368421052631579,
+    "ms": 1298.811000000569
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Vous les voir.",
+    "cer": 0.631578947368421,
+    "ms": 1139.6567999981926
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Vous les vois reçus.",
+    "cer": 0.42105263157894735,
+    "ms": 1231.923800005461
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Voulez-vous un rossi ?",
+    "cer": 0.21052631578947367,
+    "ms": 1351.2061000001268
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Je ne veux que ce qui m'appartient de droit.",
+  "synth_ms": 130.97140000172658,
+  "dur": 1.9620861678004535,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Je ne veux que ce qui m'appartient de droit.",
+   "cer": 0.0,
+   "ms": 1563.5213999994448
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Où sont vos enfants ?",
+    "cer": 0.8372093023255814,
+    "ms": 1355.007600002864
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Je ne veux que ce qui m'apparaît.",
+    "cer": 0.3023255813953488,
+    "ms": 1397.5059000003967
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Je ne veux que ce qui m'appartient de droit.",
+    "cer": 0.0,
+    "ms": 1587.4315999972168
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Je ne veux que ce qui m'appartient de droit.",
+    "cer": 0.0,
+    "ms": 1709.776099996816
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Il faut que je me rase avant de partir.",
+  "synth_ms": 123.12440000096103,
+  "dur": 2.043356009070295,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Il faut que je me rase avant de partir.",
+   "cer": 0.0,
+   "ms": 1485.294199999771
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Elle me laissera choisir un cadeau.",
+    "cer": 0.7631578947368421,
+    "ms": 1466.808299999684
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Il faut que je me rase avant...",
+    "cer": 0.2631578947368421,
+    "ms": 1260.2124999975786
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Il faut que je me rase avant de partir.",
+    "cer": 0.0,
+    "ms": 1558.8556000002427
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Il faut que je me rajonne de partir.",
+    "cer": 0.18421052631578946,
+    "ms": 1616.3225000054808
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "C'est mieux comme ça.",
+  "synth_ms": 71.02389999636216,
+  "dur": 1.207437641723356,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "C'est mieux comme ça.",
+   "cer": 0.0,
+   "ms": 1224.2245000015828
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ma grand-mère Maternelle persiste à porter ses tropes démodées.",
+    "cer": 2.6,
+    "ms": 2028.235699996003
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "C'est mieux comme...",
+    "cer": 0.15,
+    "ms": 1353.133099997649
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "C'est mieux comme ça.",
+    "cer": 0.0,
+    "ms": 1615.29889999656
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "C'est mieux comme ça.",
+    "cer": 0.0,
+    "ms": 1366.8557999990298
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Il fait quel temps ?",
+  "synth_ms": 66.80780000169761,
+  "dur": 1.195827664399093,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Il fait quel temps ?",
+   "cer": 0.0,
+   "ms": 1296.4625000022352
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Il n'y a rien d'inhabituel à signaler.",
+    "cer": 1.5,
+    "ms": 1431.0934000022826
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Il fait que...",
+    "cer": 0.3888888888888889,
+    "ms": 1068.2473999986541
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Il fait quel temps ?",
+    "cer": 0.0,
+    "ms": 1141.7669000002206
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Il fait quel temps ?",
+    "cer": 0.0,
+    "ms": 1087.7632000047015
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Quelle quantité de sucre utilises-tu ?",
+  "synth_ms": 101.84809999918798,
+  "dur": 1.8459863945578232,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Quelle quantité de sucre utilises-tu ?",
+   "cer": 0.0,
+   "ms": 1790.1908999992884
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Cette nuit-là, il fit en rêve horrible.",
+    "cer": 0.8333333333333334,
+    "ms": 1835.1269999984652
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Quelle quantité de sucre...",
+    "cer": 0.3333333333333333,
+    "ms": 1309.346199996071
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Quelle quantité de sucre utilise-tu ?",
+    "cer": 0.027777777777777776,
+    "ms": 1139.4689999942784
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Quelle quantité de sucre utilises-tu ?",
+    "cer": 0.0,
+    "ms": 1202.069400002074
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "J'ai connu un type qui s'appelait Tom.",
+  "synth_ms": 114.41430000559194,
+  "dur": 2.2058956916099772,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "J'ai connu un type qui s'appelait Tom.",
+   "cer": 0.0,
+   "ms": 1280.9772999971756
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "La femme a de belles jours.",
+    "cer": 0.7837837837837838,
+    "ms": 1173.5161000033258
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'ai connu un type qui...",
+    "cer": 0.40540540540540543,
+    "ms": 1366.6636999987531
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "J'ai connu un type qui s'appelait Tom.",
+    "cer": 0.0,
+    "ms": 1745.89730000298
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "J'ai connu un type qui s'appelait Tom.",
+    "cer": 0.0,
+    "ms": 1726.325799994811
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Auriez-vous des vêtements pour enfants ?",
+  "synth_ms": 102.56720000325004,
+  "dur": 1.7763265306122449,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Auriez-vous des vêtements pour enfants?",
+   "cer": 0.0,
+   "ms": 1410.8829999968293
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Il a une cousine musulmane.",
+    "cer": 0.7368421052631579,
+    "ms": 1625.4598000014084
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Oriez-vous des vêtements ?",
+    "cer": 0.39473684210526316,
+    "ms": 1419.5784000039566
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Oriez-vous des vêtements pour enfants ?",
+    "cer": 0.05263157894736842,
+    "ms": 1307.0779999980005
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Auriez-vous de vêtements pour enfants ?",
+    "cer": 0.02631578947368421,
+    "ms": 1428.5976000028313
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Où sont vos enfants ?",
+  "synth_ms": 73.2032000014442,
+  "dur": 1.2190476190476192,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Où sont vos enfants ?",
+   "cer": 0.0,
+   "ms": 1285.4683000041405
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Pourquoi me font-elles ceci ?",
+    "cer": 1.105263157894737,
+    "ms": 1244.9455999958445
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Où sont vos...",
+    "cer": 0.42105263157894735,
+    "ms": 5007.24210000044
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Où sont vos enfants ?",
+    "cer": 0.0,
+    "ms": 1418.1479000035324
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "On se voit enfin.",
+    "cer": 0.47368421052631576,
+    "ms": 1380.5801999988034
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Elles me laissèrent choisir un cadeau.",
+  "synth_ms": 107.3644999996759,
+  "dur": 1.8924263038548752,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Elle me laissera choisir un cadeau.",
+   "cer": 0.13513513513513514,
+   "ms": 1872.9793000020436
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "La capitale de l'équateur, Équito, située dans la province montagneuse de Pichincha.",
+    "cer": 1.7297297297297298,
+    "ms": 2425.5441000059363
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Elle me laissera choisir.",
+    "cer": 0.40540540540540543,
+    "ms": 1414.7519999969518
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Elle me laissera choisir un cadeau.",
+    "cer": 0.13513513513513514,
+    "ms": 1482.15650000202
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Elle me laissera choisir un cadeau.",
+    "cer": 0.13513513513513514,
+    "ms": 1246.997399997781
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Ma grand-mère maternelle persiste à porter cette robe démodée.",
+  "synth_ms": 217.00070000224514,
+  "dur": 3.355283446712018,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Ma grand-mère Maternelle persiste à porter ses tropes démodées.",
+   "cer": 0.13114754098360656,
+   "ms": 1770.6840999962878
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Comment se fait-il que vous connaissiez Tom ?",
+    "cer": 0.7704918032786885,
+    "ms": 1332.0313000003807
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ma grand-mère maternelle persiste.",
+    "cer": 0.45901639344262296,
+    "ms": 1263.5850999940885
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ma grand-mère maternelle persiste à porter cette robe démodée.",
+    "cer": 0.0,
+    "ms": 1808.9283000008436
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ma grand-mère maternelle persiste à porter ses trobes démodées.",
+    "cer": 0.11475409836065574,
+    "ms": 1724.4997000016156
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Il n'y a rien d'inhabituel à signaler.",
+  "synth_ms": 249.0475000013248,
+  "dur": 2.10140589569161,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Il n'y a rien d'inhabituel à signaler.",
+   "cer": 0.0,
+   "ms": 1741.1713000037707
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Va-tu y aller avec Tom ?",
+    "cer": 0.7567567567567568,
+    "ms": 1249.6043999999529
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Il n'y a rien d'inhabitué.",
+    "cer": 0.35135135135135137,
+    "ms": 1682.6946000001044
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Il n'y a rien d'inhabituel à signaler.",
+    "cer": 0.0,
+    "ms": 1721.079799994186
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Il n'y a rien d'inévituel à signaler.",
+    "cer": 0.08108108108108109,
+    "ms": 1813.2996999993338
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Cette nuit-là, il fit un rêve horrible.",
+  "synth_ms": 222.89859999727923,
+  "dur": 2.705124716553288,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Cette nuit-là, il fit en rêve horrible.",
+   "cer": 0.02702702702702703,
+   "ms": 1666.924500001187
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tom dit qu'il aime comme on m'érichante.",
+    "cer": 0.7297297297297297,
+    "ms": 1481.0775000005378
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Cette nuit-là, il fit en...",
+    "cer": 0.40540540540540543,
+    "ms": 1259.5919000013964
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Cette nuit là, il fit en rêve horrible.",
+    "cer": 0.02702702702702703,
+    "ms": 1311.429200002749
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Cette nuit-là, il fit en rêve horrible.",
+    "cer": 0.02702702702702703,
+    "ms": 1976.6731999989133
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "La femme a de belles joues.",
+  "synth_ms": 137.16930000373395,
+  "dur": 1.7763265306122449,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "La femme a de belles jours.",
+   "cer": 0.038461538461538464,
+   "ms": 1246.413399996527
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Peut-elle parler néerlandais ?",
+    "cer": 0.8076923076923077,
+    "ms": 1301.0705999986385
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "La femme adhique.",
+    "cer": 0.5,
+    "ms": 1135.6865000052494
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "La femme a de belles jours.",
+    "cer": 0.038461538461538464,
+    "ms": 1230.6318999981158
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "La femme a de belles jambes.",
+    "cer": 0.11538461538461539,
+    "ms": 1367.3573000050965
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Il a une cousine musulmane.",
+  "synth_ms": 158.6163999963901,
+  "dur": 1.799546485260771,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Il a une cousine musulmane.",
+   "cer": 0.0,
+   "ms": 1300.7237000056193
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "J'ai trouvé la fuite.",
+    "cer": 0.7692307692307693,
+    "ms": 1276.759200001834
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Il a une cousine m...",
+    "cer": 0.3076923076923077,
+    "ms": 1180.7872999997926
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Il a une cousine musulmane.",
+    "cer": 0.0,
+    "ms": 1441.2463000044227
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Il a une cousine musulmane.",
+    "cer": 0.0,
+    "ms": 1208.4500999990269
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Pourquoi me font-elles ceci ?",
+  "synth_ms": 172.23350000131177,
+  "dur": 1.5209070294784581,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Pourquoi me font-elles ceci ?",
+   "cer": 0.0,
+   "ms": 1351.0169000001042
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Mérifie croire qu'elle était malade pour éviter d'aller à l'école.",
+    "cer": 1.7777777777777777,
+    "ms": 1898.1949000008171
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Pourquoi me font t-",
+    "cer": 0.37037037037037035,
+    "ms": 1294.432599999709
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Pourquoi me font-elles ceci ?",
+    "cer": 0.0,
+    "ms": 1295.934200003103
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Pourquoi me font-elles ceci ?",
+    "cer": 0.0,
+    "ms": 1387.0996999976342
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "La capitale de l'Équateur est Quito, située dans la province montagneuse de Pichincha.",
+  "synth_ms": 372.984900001029,
+  "dur": 4.806530612244898,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "La capitale de l'équateur, Équito, située dans la province montagneuse de Pichincha.",
+   "cer": 0.047619047619047616,
+   "ms": 2549.7400000022026
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Vous avez perdu, n'est-ce pas ?",
+    "cer": 0.8214285714285714,
+    "ms": 1511.8776999952388
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "La capitale de l'équateur, Equito, située...",
+    "cer": 0.5357142857142857,
+    "ms": 1812.315299997863
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "La capitale de l'équateur, Équito, située dans la province montagneuse de Pichincha.",
+    "cer": 0.047619047619047616,
+    "ms": 2120.7829999984824
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "La capitale de l'équateur, Equito, située dans la province montagneuse de Pichancha.",
+    "cer": 0.047619047619047616,
+    "ms": 1718.0183999953442
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Comment se fait-il que vous connaissiez Tom ?",
+  "synth_ms": 136.34140000067418,
+  "dur": 2.124625850340136,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Comment se fait-il que vous connaissiez Tom ?",
+   "cer": 0.0,
+   "ms": 1446.720899999491
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'aimerais avoir une baguette magique.",
+    "cer": 0.7674418604651163,
+    "ms": 1623.6528000008548
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Comment se fait-il que vous connaissez ?",
+    "cer": 0.11627906976744186,
+    "ms": 1169.1132000050857
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Comment se fait-il que vous connaissiez Tom ?",
+    "cer": 0.0,
+    "ms": 1243.8915999955498
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Comment ça fait-il que vous connaissiez Thames ?",
+    "cer": 0.13953488372093023,
+    "ms": 1433.0546999990474
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Vas-tu y aller avec Tom?",
+  "synth_ms": 87.09280000039143,
+  "dur": 1.5325170068027212,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Va-tu y aller avec Tom ?",
+   "cer": 0.043478260869565216,
+   "ms": 1184.5100999998976
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ce livre pourrait être utile.",
+    "cer": 1.0,
+    "ms": 1108.098800003063
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Va-tu y aller avec...",
+    "cer": 0.21739130434782608,
+    "ms": 1234.5041999942623
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "va tu y aller avec",
+    "cer": 0.21739130434782608,
+    "ms": 1134.3583999987459
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Va-tu y aller avec Tom ?",
+    "cer": 0.043478260869565216,
+    "ms": 1253.0617999946116
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Tom dit qu'il aime comment Mary chante.",
+  "synth_ms": 121.00789999385597,
+  "dur": 2.1942857142857144,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom dit qu'il aime comme on m'érichante.",
+   "cer": 0.18421052631578946,
+   "ms": 1614.2590999952517
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Je n'ai jamais pensé que je dirais ceci.",
+    "cer": 0.8421052631578947,
+    "ms": 1334.797499999695
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom dit qu'il aime comme on...",
+    "cer": 0.3157894736842105,
+    "ms": 1385.4686000049696
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "comme dit qu'il aime comme on m'érichante",
+    "cer": 0.2631578947368421,
+    "ms": 1902.9537000023993
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Comme du qui l'aime, comme en mérichante.",
+    "cer": 0.34210526315789475,
+    "ms": 1642.802099995606
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Peut-elle parler néerlandais ?",
+  "synth_ms": 91.32959999988088,
+  "dur": 1.555736961451247,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Peut-elle parler néerlandais ?",
+   "cer": 0.0,
+   "ms": 1500.1177999947686
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Elle a dansé avec lui.",
+    "cer": 0.75,
+    "ms": 1518.3000000033644
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Peut-elle parler...",
+    "cer": 0.42857142857142855,
+    "ms": 1313.4422000002814
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Peut-elle parler néerlandais ?",
+    "cer": 0.0,
+    "ms": 1849.4846999965375
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Peut-elle parler néerlandais ?",
+    "cer": 0.0,
+    "ms": 1573.8245000029565
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "J'ai trouvé la fuite.",
+  "synth_ms": 78.59319999988656,
+  "dur": 1.2654875283446712,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "J'ai trouvé la fuite.",
+   "cer": 0.0,
+   "ms": 1330.1548000017647
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "La Terre, Mars et Jupiter sont des planètes.",
+    "cer": 1.65,
+    "ms": 1483.4508999992977
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'ai trouvé...",
+    "cer": 0.45,
+    "ms": 1288.4864000006928
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "J'ai trouvé la fuite.",
+    "cer": 0.0,
+    "ms": 1390.4786999992211
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "J'ai trouvé la fuite.",
+    "cer": 0.0,
+    "ms": 1269.1790999961086
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Mary fit croire qu'elle était malade pour éviter d'aller à l'école.",
+  "synth_ms": 226.17690000333823,
+  "dur": 3.436553287981859,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Mérifie croire qu'elle était malade pour éviter d'aller à l'école.",
+   "cer": 0.06060606060606061,
+   "ms": 1732.2187000027043
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tu aurais dû commencer sans moi.",
+    "cer": 0.7727272727272727,
+    "ms": 1296.346299997822
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Mérifie croire qu'elle était malade pour...",
+    "cer": 0.4393939393939394,
+    "ms": 1692.7278000002843
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Mérifie croire qu'elle était malade pour éviter d'aller à l'école.",
+    "cer": 0.06060606060606061,
+    "ms": 2284.8987999968813
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Mérifie croire qu'elle était malade pour éviter d'aller à l'école.",
+    "cer": 0.06060606060606061,
+    "ms": 2093.4594000063953
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Vous avez perdu, n'est-ce pas ?",
+  "synth_ms": 89.17310000106227,
+  "dur": 1.5673469387755101,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Vous avez perdu, n'est-ce pas ?",
+   "cer": 0.0,
+   "ms": 1397.7715000000899
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Elle le laissa tomber parce qu'elle pensait qu'il était d'un pauvre type.",
+    "cer": 2.0,
+    "ms": 2399.095499997202
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Vous avez perdu.",
+    "cer": 0.4642857142857143,
+    "ms": 1105.7958000019426
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Vous avez perdu, n'est-ce pas ?",
+    "cer": 0.0,
+    "ms": 1575.232999995933
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Vous avez perdu, n'est-ce pas ?",
+    "cer": 0.0,
+    "ms": 1683.0706000037026
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "J'aimerais avoir une baguette magique.",
+  "synth_ms": 104.70239999995101,
+  "dur": 1.8808163265306121,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "J'aimerais avoir une baguette magique.",
+   "cer": 0.0,
+   "ms": 1622.8613999992376
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "L'agresseur s'est jeté sur moi et a volé mon sac à main.",
+    "cer": 1.162162162162162,
+    "ms": 1983.2070999982534
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'aimerais avoir une belle...",
+    "cer": 0.35135135135135137,
+    "ms": 1427.0748000053572
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "J'aimerais avoir une baguette magique.",
+    "cer": 0.0,
+    "ms": 1485.3527000013855
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "J'aimerais avoir une baguette magique.",
+    "cer": 0.0,
+    "ms": 1465.3991000013775
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Ce livre pourrait t'être utile.",
+  "synth_ms": 96.09069999714848,
+  "dur": 1.7531065759637188,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ce livre pourrait être utile.",
+   "cer": 0.06666666666666667,
+   "ms": 1355.0618000008399
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Je suis tous les débats politiques à la télé.",
+    "cer": 1.0666666666666667,
+    "ms": 1376.096599997254
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ce livre pourrait être...",
+    "cer": 0.26666666666666666,
+    "ms": 1300.3306000027806
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ce livre pourrait être utile.",
+    "cer": 0.06666666666666667,
+    "ms": 1245.139200000267
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ce livre pourrait être utile.",
+    "cer": 0.06666666666666667,
+    "ms": 1231.5630999946734
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Je n'ai jamais pensé que je dirais ceci.",
+  "synth_ms": 140.68550000229152,
+  "dur": 2.066575963718821,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Je n'ai jamais pensé que je dirais ceci.",
+   "cer": 0.0,
+   "ms": 1591.9429999994463
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Je pensais que nous pouvions discuter.",
+    "cer": 0.7435897435897436,
+    "ms": 1581.8000999934156
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Je n'ai jamais pensé que je...",
+    "cer": 0.3076923076923077,
+    "ms": 1437.7426999999443
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Je n'ai jamais pensé que je dirais ceci.",
+    "cer": 0.0,
+    "ms": 1641.5823999996064
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Je n'ai jamais pensé que je dirais ceci.",
+    "cer": 0.0,
+    "ms": 1416.7184999969322
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Elle a dansé avec lui.",
+  "synth_ms": 86.95599999919068,
+  "dur": 1.3931972789115645,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Elle a dansé avec lui.",
+   "cer": 0.0,
+   "ms": 1249.6275000012247
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Est-ce que tu as un drapeau de l'espéranto ?",
+    "cer": 1.5238095238095237,
+    "ms": 1814.3311999956495
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Elle a dansé à f...",
+    "cer": 0.3333333333333333,
+    "ms": 1269.6396000028471
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Elle a dansé avec lui.",
+    "cer": 0.0,
+    "ms": 1298.1300000028568
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Elle a dansé avec lui.",
+    "cer": 0.0,
+    "ms": 1201.1828000031528
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "La Terre, Mars et Jupiter sont des planètes.",
+  "synth_ms": 169.54360000090674,
+  "dur": 3.006984126984127,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "La Terre, Mars et Jupiter sont des planètes.",
+   "cer": 0.0,
+   "ms": 1601.9310999981826
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Je veux juste ce qui est le meilleur pour toi.",
+    "cer": 0.8095238095238095,
+    "ms": 1479.9893999952474
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "La Terre, Mars et...",
+    "cer": 0.6190476190476191,
+    "ms": 1184.8494000005303
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "La Terre, Mars et Jupiter sont des planètes.",
+    "cer": 0.0,
+    "ms": 1865.0595999934012
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "La Terre, Mars et Jupiter sont des planètes.",
+    "cer": 0.0,
+    "ms": 1495.0110999998287
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Tu aurais dû commencer sans moi.",
+  "synth_ms": 102.16789999685716,
+  "dur": 1.6602267573696146,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tu aurais dû commencer sans moi.",
+   "cer": 0.0,
+   "ms": 1263.4837000005064
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Il y a une pierre sur le plancher.",
+    "cer": 0.9032258064516129,
+    "ms": 1753.4608999994816
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tu aurais dû commencer.",
+    "cer": 0.2903225806451613,
+    "ms": 1397.2372999996878
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tu aurais dû commencer sans moi.",
+    "cer": 0.0,
+    "ms": 1537.2539999953005
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tu aurais dû commencer sans moi.",
+    "cer": 0.0,
+    "ms": 1429.864899997483
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Elle le laissa tomber parce qu'elle pensait qu'il était un pauvre type.",
+  "synth_ms": 212.14879999752156,
+  "dur": 3.355283446712018,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Elle le laissa tomber parce qu'elle pensait qu'il était d'un pauvre type.",
+   "cer": 0.02857142857142857,
+   "ms": 1489.0700000032666
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Quelle poste occupe-tu ?",
+    "cer": 0.7714285714285715,
+    "ms": 1164.312199995038
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Elle le laisse à tomber parce qu'elle pensait...",
+    "cer": 0.42857142857142855,
+    "ms": 1849.9613000021782
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Elle le laissa tomber parce qu'elle pensait qu'il était d'un pauvre type.",
+    "cer": 0.02857142857142857,
+    "ms": 1780.081999997492
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Elle le laissa tomber parce qu'elle pensait qu'il était un pauvre type.",
+    "cer": 0.0,
+    "ms": 1990.4640000022482
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "L'agresseur s'est jeté sur moi et a volé mon sac à main.",
+  "synth_ms": 196.99799999943934,
+  "dur": 3.1695238095238096,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "L'agresseur s'est jeté sur moi et a volé mon sac à main.",
+   "cer": 0.0,
+   "ms": 1972.9764000003343
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "J'aime la neige. C'est si beau.",
+    "cer": 0.7454545454545455,
+    "ms": 1501.4034000050742
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "L'agresseur s'est jeté sur moi.",
+    "cer": 0.45454545454545453,
+    "ms": 1679.099300003145
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "L'agresseur s'est jeté sur moi et a volé mon sac à main.",
+    "cer": 0.0,
+    "ms": 2005.8064999975613
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "La graisseur s'est jetée sur moi et avait les mons à camin.",
+    "cer": 0.3090909090909091,
+    "ms": 2714.5958000037353
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Je suis tous les débats politiques à la télé.",
+  "synth_ms": 144.1151999970316,
+  "dur": 2.414875283446712,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Je suis tous les débats politiques à la télé.",
+   "cer": 0.0,
+   "ms": 1943.0837999971118
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Les hommes sont différents des animaux en cela qu'ils pensent et parlent.",
+    "cer": 1.2045454545454546,
+    "ms": 1986.698199994862
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Je suis tous les débats pol…",
+    "cer": 0.38636363636363635,
+    "ms": 1769.104300001345
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Je suis tous les débats politiques à la télé.",
+    "cer": 0.0,
+    "ms": 1435.5493999973987
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Je suis TOULE DE BANN POLITIQUE à la télé.",
+    "cer": 0.18181818181818182,
+    "ms": 1741.9987999965088
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Je pensais que nous pouvions discuter.",
+  "synth_ms": 125.2946000022348,
+  "dur": 1.8808163265306121,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Je pensais que nous pouvions discuter.",
+   "cer": 0.0,
+   "ms": 1541.1579999999958
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Voulez-vous un reçu ?",
+    "cer": 0.7297297297297297,
+    "ms": 1450.2677999989828
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Je pensais que nous pouvions...",
+    "cer": 0.24324324324324326,
+    "ms": 1431.2818000034895
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Je pensais que nous pouvions discuter.",
+    "cer": 0.0,
+    "ms": 1663.0948999954853
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Je pensais que vous pouviez discuter.",
+    "cer": 0.10810810810810811,
+    "ms": 1482.9533000010997
+   }
+  }
+ },
+ {
+  "lang": "fr",
+  "text": "Est-ce que tu as un drapeau de l’espéranto ?",
+  "synth_ms": 135.3841000018292,
+  "dur": 2.147845804988662,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Est-ce que tu as un drapeau de l'espéranto ?",
+   "cer": 0.0,
+   "ms": 2213.5783999983687
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Je ne veux que ce qui m'appartient de droit.",
+    "cer": 0.6666666666666666,
+    "ms": 1839.0056999996887
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Est-ce que tu as un drapeau de...",
+    "cer": 0.2857142857142857,
+    "ms": 1582.335899998725
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Est-ce que tu as un drapeau de l'espéranto ?",
+    "cer": 0.0,
+    "ms": 1474.2982000025222
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Est-ce que tu as un drapeau de l'espéranto ?",
+    "cer": 0.0,
+    "ms": 1510.7382999995025
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Es scheint, dass wir uns verirrt haben.",
+  "synth_ms": 107.15129999880446,
+  "dur": 2.0085260770975055,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Es scheint, dass sie uns verehrt haben.",
+   "cer": 0.10810810810810811,
+   "ms": 1381.1908999996376
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Wer kann mir Zugang zu Zitter der Lüffer schaffen?",
+    "cer": 0.9459459459459459,
+    "ms": 1227.53499999817
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Es scheint, dass wir uns...",
+    "cer": 0.3783783783783784,
+    "ms": 1281.096600003366
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Es scheint, dass wir uns verehrt haben.",
+    "cer": 0.05405405405405406,
+    "ms": 1780.3411999993841
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Es scheint, dass sie uns verirrt haben.",
+    "cer": 0.05405405405405406,
+    "ms": 1659.7477000032086
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Das war ein Aprilscherz.",
+  "synth_ms": 71.42169999860926,
+  "dur": 1.4164172335600906,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Das war ein Abrillschatz.",
+   "cer": 0.17391304347826086,
+   "ms": 1204.955000001064
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Die Kinder fanden die Weihnachtsgeschenke versteckt unter dem Bett.",
+    "cer": 2.3043478260869565,
+    "ms": 2156.5075000034994
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das war ein Abriss.",
+    "cer": 0.30434782608695654,
+    "ms": 1357.302800002799
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Das war ein Abril Schatz.",
+    "cer": 0.17391304347826086,
+    "ms": 1392.3161999991862
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Das war ein Abräscherz.",
+    "cer": 0.13043478260869565,
+    "ms": 1459.1691000023275
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Bitte sage mir, was ich falsch mache.",
+  "synth_ms": 105.66970000218134,
+  "dur": 2.078185941043084,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Bitte sage mir, was ich falsch mache.",
+   "cer": 0.0,
+   "ms": 1484.9154000039562
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Frauen kommen gratis in die Disco und erhalten auch gratis Getränke.",
+    "cer": 1.4285714285714286,
+    "ms": 2075.3974999970524
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Bitte sage mir, was ...",
+    "cer": 0.4857142857142857,
+    "ms": 1188.2840000034776
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bitte sage mir, was ich falsch mache.",
+    "cer": 0.0,
+    "ms": 1565.0575000036042
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bitte sagen mir, was ich falsch mache.",
+    "cer": 0.02857142857142857,
+    "ms": 1506.5829000013764
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Sie hat große Brüste.",
+  "synth_ms": 82.51790000213077,
+  "dur": 1.4628571428571429,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Sie hat große Brüste.",
+   "cer": 0.0,
+   "ms": 1361.2164000005578
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Habt ihr die Zeit mit Tom verbracht?",
+    "cer": 1.3,
+    "ms": 1536.7279999991297
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Sie hat große...",
+    "cer": 0.35,
+    "ms": 1327.3425000006682
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Sie hat große Brüste.",
+    "cer": 0.0,
+    "ms": 1454.576399999496
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Sie hat große Brüste.",
+    "cer": 0.0,
+    "ms": 1380.8020999931614
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ich hätte heute Abend Lust auf Pizza.",
+  "synth_ms": 121.49440000212053,
+  "dur": 2.124625850340136,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ich hätte heute Abend Lust auf Pizza.",
+   "cer": 0.0,
+   "ms": 1304.4047000003047
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Sie ruht sich jetzt aus.",
+    "cer": 0.75,
+    "ms": 1252.0340999981272
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ich hätte heute Abend nur...",
+    "cer": 0.3611111111111111,
+    "ms": 1362.850499994238
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ich hätte heute Abend Lust auf Pizza.",
+    "cer": 0.0,
+    "ms": 1695.4254000011133
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ich hätte heute Abend Lust auf Pizza.",
+    "cer": 0.0,
+    "ms": 1719.04949999589
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Mein Freund sah kaum auf, als ich eintrat.",
+  "synth_ms": 136.85770000302,
+  "dur": 2.670294784580499,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Mein Freund sah kaum auf, als ich eintrat.",
+   "cer": 0.0,
+   "ms": 1887.4739000020782
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Erinnerst du dich, in welchem Jahr das geschehen ist?",
+    "cer": 0.85,
+    "ms": 1936.226700003317
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Mein Freund sah kaum auf.",
+    "cer": 0.4,
+    "ms": 1424.287000001641
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Mein Freund sah kaum auf, als ich eintrat.",
+    "cer": 0.0,
+    "ms": 1610.0479000015184
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Mein Freund sah kaum auf, als ich eintrat.",
+    "cer": 0.0,
+    "ms": 1620.3793000022415
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Das zugrundeliegende Problem ist nicht verschwunden.",
+  "synth_ms": 158.23769999406068,
+  "dur": 2.9257142857142857,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Das zugrunde liegende Problem ist nicht verschwunden.",
+   "cer": 0.0196078431372549,
+   "ms": 1832.8487999970093
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Eine Hausfrau sollte sparsam sein.",
+    "cer": 0.8235294117647058,
+    "ms": 1484.0609000020777
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das zugrunde liegende Problem",
+    "cer": 0.47058823529411764,
+    "ms": 1207.5917000038316
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Das zugrunde liegende Problem ist nicht verschwunden.",
+    "cer": 0.0196078431372549,
+    "ms": 1339.9012000008952
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Das zukundlende Problem ist nicht verschwunden.",
+    "cer": 0.11764705882352941,
+    "ms": 1373.6931000021286
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wer kann mir Zugang zur Zitadelle verschaffen?",
+  "synth_ms": 132.7584000027855,
+  "dur": 2.3568253968253967,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Wer kann mir Zugang zu Zitter der Lüffer schaffen?",
+   "cer": 0.24444444444444444,
+   "ms": 1874.5266000041738
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ist es nicht schade, dass Tom und Maria nicht miteinander auskommen?",
+    "cer": 1.1111111111111112,
+    "ms": 2098.3680999997887
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wer kann mir Zugang zu Zitter...",
+    "cer": 0.37777777777777777,
+    "ms": 1364.602300003753
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wer kann mit Zug und zu Zitter der Lüffer schaffen?",
+    "cer": 0.3333333333333333,
+    "ms": 1255.2299999952083
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wer kann mit Zukunft zur Zitadelle verschaffen?",
+    "cer": 0.1111111111111111,
+    "ms": 1398.9985000007437
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Die Kinder fanden die Weihnachtsgeschenke versteckt unter dem Bett.",
+  "synth_ms": 196.30229999893345,
+  "dur": 3.2624036281179136,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Die Kinder fanden die Weihnachtsgeschenke versteckt unter dem Bett.",
+   "cer": 0.0,
+   "ms": 1837.0345000002999
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ich möchte, dass du gleich nach der Schule nach Hause kommst.",
+    "cer": 0.7121212121212122,
+    "ms": 1914.367299999867
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Die Kinder fanden die Weihnachtsgeschenke.",
+    "cer": 0.3787878787878788,
+    "ms": 1467.7129999981844
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Die Kinder fanden die Weihnachtsgeschenke versteckt unter dem Bett.",
+    "cer": 0.0,
+    "ms": 1734.6805000051972
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Die Kinder fanden die Weihnachtsgeschenke versteckt unter dem Bett.",
+    "cer": 0.0,
+    "ms": 2548.9419000005
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Frauen kommen gratis in die Disko und erhalten auch gratis Getränke.",
+  "synth_ms": 205.50440000079107,
+  "dur": 4.040272108843538,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Frauen kommen gratis in die Disco und erhalten auch gratis Getränke.",
+   "cer": 0.014925373134328358,
+   "ms": 1642.913799994858
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Was macht dich so richtig wütend?",
+    "cer": 0.7313432835820896,
+    "ms": 1527.1257999993395
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Frauen kommen gratis in die Disco und erhalten ...",
+    "cer": 0.3283582089552239,
+    "ms": 1660.7652999955462
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Frauen kommen gratis in die Disko und erhalten auch gratis Getränke.",
+    "cer": 0.0,
+    "ms": 1811.9860000006156
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Frauen kommen gratis in die Disco und erhalten auch gratis Getränke.",
+    "cer": 0.014925373134328358,
+    "ms": 2068.2951000053436
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Habt ihr je Zeit mit Tom verbracht?",
+  "synth_ms": 110.45609999564476,
+  "dur": 1.8924263038548752,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Habt ihr die Zeit mit Tom verbracht?",
+   "cer": 0.058823529411764705,
+   "ms": 1412.5606000015978
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Wann essen sie in der Regel zum Mittag?",
+    "cer": 0.9117647058823529,
+    "ms": 1341.633500000171
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Habt ihr die Zeit mit...",
+    "cer": 0.47058823529411764,
+    "ms": 1318.9668000050006
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Habt ihr die Zeit mit dem Verbracht?",
+    "cer": 0.11764705882352941,
+    "ms": 1347.8155999982846
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Habt ihr die Zeit mit dem Ton verbracht?",
+    "cer": 0.20588235294117646,
+    "ms": 1505.8718000000226
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Sie ruht sich jetzt aus.",
+  "synth_ms": 75.59279999986757,
+  "dur": 1.3003174603174603,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Sie ruht sich jetzt aus.",
+   "cer": 0.0,
+   "ms": 1287.199899998086
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Oh mein Gott, das ist ja mein Haus!",
+    "cer": 0.9130434782608695,
+    "ms": 1454.906500002835
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Sie ruht sich jetzt...",
+    "cer": 0.17391304347826086,
+    "ms": 1194.6011000036378
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Sie ruht sich jetzt aus.",
+    "cer": 0.0,
+    "ms": 1329.0982999969856
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Sieh gut sich jetzt aus.",
+    "cer": 0.13043478260869565,
+    "ms": 1414.010699998471
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Erinnerst du dich, in welchem Jahr das geschehen ist?",
+  "synth_ms": 137.9707000014605,
+  "dur": 2.6354648526077096,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Erinnerst du dich, in welchem Jahr das geschehen ist?",
+   "cer": 0.0,
+   "ms": 2178.8243999981205
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom hat einmal bei uns in der Nähe gewohnt.",
+    "cer": 0.7647058823529411,
+    "ms": 1723.0793000053382
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Erinnerst du dich, in welchen ...",
+    "cer": 0.45098039215686275,
+    "ms": 1356.6142999989097
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Erinnerst du dich, in welchem Jahr das Geschehen ist?",
+    "cer": 0.0,
+    "ms": 1888.0425999959698
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Beinahe es du dich, in welchem du alles geschehen bist?",
+    "cer": 0.29411764705882354,
+    "ms": 1502.671800000826
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Eine Hausfrau sollte sparsam sein.",
+  "synth_ms": 120.77429999771994,
+  "dur": 2.3103854875283445,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Eine Hausfrau sollte sparsam sein.",
+   "cer": 0.0,
+   "ms": 1321.8782000039937
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Sind ihre Busen echt oder hat sie nachgerufen?",
+    "cer": 1.0,
+    "ms": 1438.4839999984251
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Eine Hausfrau sollte...",
+    "cer": 0.3939393939393939,
+    "ms": 1213.4616999974241
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ein Haus raus sollte sparsam sein.",
+    "cer": 0.09090909090909091,
+    "ms": 1199.2902999991202
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Eine Hausfrau sollte Spaß sein sein.",
+    "cer": 0.15151515151515152,
+    "ms": 1336.5439999979571
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ist es nicht schade, dass Tom und Maria nicht miteinander auskommen?",
+  "synth_ms": 223.27560000121593,
+  "dur": 3.610702947845805,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ist es nicht schade, dass Tom und Maria nicht miteinander auskommen?",
+   "cer": 0.0,
+   "ms": 1485.96190000535
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Er war gut in der Schule.",
+    "cer": 0.7727272727272727,
+    "ms": 1518.022700001893
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ist es nicht schade, dass Tom und Marie...",
+    "cer": 0.42424242424242425,
+    "ms": 1805.2382999958354
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ist es nicht schade, dass Tom und Maria nicht miteinander auskommen?",
+    "cer": 0.0,
+    "ms": 1773.6013000030653
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ist es nicht schade, dass Tom und Marcia nicht miteinander auskommen?",
+    "cer": 0.015151515151515152,
+    "ms": 1637.5943000020925
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ich möchte, daß du gleich nach der Schule nach Hause kommst.",
+  "synth_ms": 166.2692000027164,
+  "dur": 2.670294784580499,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Ich möchte, dass du gleich nach der Schule nach Hause kommst.",
+   "cer": 0.034482758620689655,
+   "ms": 1706.4634999987902
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Maria weinte, als sie die Geschichte hörte.",
+    "cer": 0.7413793103448276,
+    "ms": 1663.8974999950733
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ich möchte, dass du gleich nach der Schuhe...",
+    "cer": 0.3448275862068966,
+    "ms": 2193.5408000063035
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ich möchte, dass du vielleicht nach der Schule nach Hause kommst.",
+    "cer": 0.1206896551724138,
+    "ms": 1532.0805000010296
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ich möchte, dass du gleich nach der Schule nach Hause kommst.",
+    "cer": 0.034482758620689655,
+    "ms": 1706.5055999992182
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Was macht dich so richtig wütend?",
+  "synth_ms": 93.4863000002224,
+  "dur": 1.6486167800453515,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Was macht dich so richtig wütend?",
+   "cer": 0.0,
+   "ms": 1318.8909999953466
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tom wartet der Stunden, nur um Maria ein paar Minuten sehen zu können.",
+    "cer": 1.6875,
+    "ms": 1224.9695999998949
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Was macht die so richtig?",
+    "cer": 0.28125,
+    "ms": 1005.9523000018089
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Was macht dich so richtig grüntend?",
+    "cer": 0.09375,
+    "ms": 1547.0006999967154
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Was macht dich so richtig mit?",
+    "cer": 0.15625,
+    "ms": 1404.3374000029871
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wann essen Sie in der Regel zu Mittag?",
+  "synth_ms": 111.13539999496425,
+  "dur": 1.9272562358276644,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Wann essen sie in der Regel zum Mittag?",
+   "cer": 0.02702702702702703,
+   "ms": 1715.2958000006038
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Wie weit ist es vom Flughafen zum Hotel?",
+    "cer": 0.7837837837837838,
+    "ms": 1725.2545000010286
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wann essen sie in der Regen?",
+    "cer": 0.2972972972972973,
+    "ms": 1386.7869999958202
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wann essen Sie in der Regel zum Mittag?",
+    "cer": 0.02702702702702703,
+    "ms": 1612.2296000030474
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Man essen sie in der Rene zum Mittag.",
+    "cer": 0.13513513513513514,
+    "ms": 1434.118999997736
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Oh mein Gott, das ist ja mein Haus!",
+  "synth_ms": 105.51610000402434,
+  "dur": 1.8575963718820863,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Oh mein Gott, das ist ja mein Haus!",
+   "cer": 0.0,
+   "ms": 1320.4869000037434
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tom schmetterte seine Tür zu.",
+    "cer": 0.7575757575757576,
+    "ms": 1403.869499998109
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Oh mein Gott, das ist...",
+    "cer": 0.3939393939393939,
+    "ms": 1132.8685999978916
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Oh mein Gott, das ist ja mein Haus.",
+    "cer": 0.0,
+    "ms": 1631.7053000020678
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Oh mein Gott, das ist ja mein Haus!",
+    "cer": 0.0,
+    "ms": 1715.8517999996548
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Tom hat einmal bei uns in der Nähe gewohnt.",
+  "synth_ms": 124.83899999642745,
+  "dur": 2.10140589569161,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom hat einmal bei uns in der Nähe gewohnt.",
+   "cer": 0.0,
+   "ms": 2004.3489000017871
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ich dachte nicht, dass Tom schlief.",
+    "cer": 0.7857142857142857,
+    "ms": 1619.4710999989184
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom hat einmal bei uns in...",
+    "cer": 0.40476190476190477,
+    "ms": 1466.8954000007943
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Komm, hat einmal bei uns in der Nähe gewohnt.",
+    "cer": 0.047619047619047616,
+    "ms": 1800.817700001062
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Kommt halt einmal bei uns in der Nähe gewohnt!",
+    "cer": 0.09523809523809523,
+    "ms": 1721.6570000018692
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Sind ihre Busen echt, oder hat sie nachgeholfen?",
+  "synth_ms": 149.10930000041844,
+  "dur": 2.8792743764172335,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Sind ihre Busen echt oder hat sie nachgerufen?",
+   "cer": 0.06521739130434782,
+   "ms": 1428.2129000057466
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Eine einzige Kerze erhältet den Raum.",
+    "cer": 0.7608695652173914,
+    "ms": 1283.7285999994492
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Sind ihre Busen echt oder ...",
+    "cer": 0.45652173913043476,
+    "ms": 1467.2271000017645
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Sind ihre Busen echt oder hat sie nachgerufen?",
+    "cer": 0.06521739130434782,
+    "ms": 1454.7546999965562
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Sind ihre Bussen echt oder hat sie nachgeholt?",
+    "cer": 0.08695652173913043,
+    "ms": 1547.1235000004526
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Er war gut in der Schule.",
+  "synth_ms": 84.87240000249585,
+  "dur": 1.474467120181406,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Er war gut in der Schule.",
+   "cer": 0.0,
+   "ms": 1278.8647000052151
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Hör auf rund zu drucksen.",
+    "cer": 0.7083333333333334,
+    "ms": 1688.306799995189
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Er war gut in der ...",
+    "cer": 0.2916666666666667,
+    "ms": 1542.7218999975594
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Der war gut in der Schule.",
+    "cer": 0.041666666666666664,
+    "ms": 1313.8592000032077
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Erwarkungte des Schuler.",
+    "cer": 0.375,
+    "ms": 1546.63260000234
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Maria weinte, als sie die Geschichte hörte.",
+  "synth_ms": 139.77539999905275,
+  "dur": 2.5309750566893423,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Maria weinte, als sie die Geschichte hörte.",
+   "cer": 0.0,
+   "ms": 1462.8764000008232
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wir müssen das haben.",
+    "cer": 0.7560975609756098,
+    "ms": 1326.8250999972224
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Maria weinte, als sie",
+    "cer": 0.5121951219512195,
+    "ms": 1293.181299995922
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Maria weinte, als sie die Geschichte hörte.",
+    "cer": 0.0,
+    "ms": 1558.985699994082
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Maria weinte, als sie die Geschichte hatte.",
+    "cer": 0.04878048780487805,
+    "ms": 1667.3349999982747
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Tom wartete Stunden, nur um Maria ein paar Minuten sehen zu können.",
+  "synth_ms": 213.82050000102026,
+  "dur": 3.877732426303855,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom wartet der Stunden, nur um Maria ein paar Minuten sehen zu können.",
+   "cer": 0.046153846153846156,
+   "ms": 1735.9505999993416
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Die Polizei hat den bewaffneten Räuber in den Kopf geschossen. Er war fast sofort tot.",
+    "cer": 1.0,
+    "ms": 2219.6970999939367
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom wartete Stunden. Nur um Maria ein...",
+    "cer": 0.4461538461538462,
+    "ms": 1509.7015999999712
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tom wartet der Stunden nur um Maria ein paar Minuten sehen zu können.",
+    "cer": 0.046153846153846156,
+    "ms": 1615.569299996423
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tom wartet der Stumpen, nur um Maria ein paar Minuten sehen zu können.",
+    "cer": 0.07692307692307693,
+    "ms": 1399.0418000030331
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wie weit ist es vom Flughafen zum Hotel?",
+  "synth_ms": 134.82930000463966,
+  "dur": 2.449705215419501,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Wie weit ist es vom Flughafen zum Hotel?",
+   "cer": 0.0,
+   "ms": 1442.5711000003503
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ich vergesse manchmal, was ich gelernt habe.",
+    "cer": 0.8205128205128205,
+    "ms": 1310.2819999985513
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wie weit ist es vom Flug?",
+    "cer": 0.38461538461538464,
+    "ms": 1383.6050000027171
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wie weit ist es vom Flughafen zum Hotel?",
+    "cer": 0.0,
+    "ms": 1621.4457000023685
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wie weit ist es vom Flughafen zum Motor?",
+    "cer": 0.07692307692307693,
+    "ms": 1401.3179000030505
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Tom schmetterte seine Tür zu.",
+  "synth_ms": 115.49609999929089,
+  "dur": 1.7414965986394557,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom schmetterte seine Tür zu.",
+   "cer": 0.0,
+   "ms": 1439.0625000014552
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das ließ mich zögern.",
+    "cer": 0.8214285714285714,
+    "ms": 1241.2997999999789
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom schmittete seine...",
+    "cer": 0.32142857142857145,
+    "ms": 1062.0186000014655
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Komm, schmittert seine Tür zu.",
+    "cer": 0.14285714285714285,
+    "ms": 1263.200199995481
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tausch mit der Tessin die Tür zu.",
+    "cer": 0.4642857142857143,
+    "ms": 1441.2026999998488
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ich dachte nicht, dass Tom schlief.",
+  "synth_ms": 119.05329999717651,
+  "dur": 1.9969160997732427,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ich dachte nicht, dass Tom schlief.",
+   "cer": 0.0,
+   "ms": 1257.875300005253
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Die Hauptstadt Nordkoreas ist Pyongyang.",
+    "cer": 0.9393939393939394,
+    "ms": 1431.5162999992026
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ich dachte nicht.",
+    "cer": 0.5151515151515151,
+    "ms": 1095.2034000001731
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ich dachte nicht, dass Tom schlief.",
+    "cer": 0.0,
+    "ms": 1464.7170999960508
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ich dachte nicht, das Ton schlief.",
+    "cer": 0.06060606060606061,
+    "ms": 1249.2899999997462
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Eine einzige Kerze erhellte den Raum.",
+  "synth_ms": 119.47049999434967,
+  "dur": 2.3103854875283445,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Eine einzige Kerze erhältet den Raum.",
+   "cer": 0.08333333333333333,
+   "ms": 1019.4664000009652
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Wenn du die Fenster schlüsst, kämen uns nicht zu viele Mücken ins Haus.",
+    "cer": 1.4444444444444444,
+    "ms": 1369.261199994071
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Eine einzige Kerze.",
+    "cer": 0.5,
+    "ms": 867.1618000007584
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Eine einzige Kerze erhält den Raum.",
+    "cer": 0.08333333333333333,
+    "ms": 885.3606000047876
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Eine einzige Kerze erhält den Raum.",
+    "cer": 0.08333333333333333,
+    "ms": 850.0218999979552
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Hör auf rumzudrucksen!",
+  "synth_ms": 88.55590000166558,
+  "dur": 1.5789569160997732,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Hör auf rund zu drucksen.",
+   "cer": 0.19047619047619047,
+   "ms": 917.5068999975338
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Das Kleinhirn braucht eine ununterbrochene Versorgung mit Blut.",
+    "cer": 2.4285714285714284,
+    "ms": 1158.494500006782
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Hör auf rum zu...",
+    "cer": 0.42857142857142855,
+    "ms": 979.8552000065683
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Hör auf, rumzutruxen.",
+    "cer": 0.19047619047619047,
+    "ms": 1041.3390999965486
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Hör auf rum zu drucksen.",
+    "cer": 0.09523809523809523,
+    "ms": 1017.6457999987178
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wir müssen das haben.",
+  "synth_ms": 72.91039999836357,
+  "dur": 1.3003174603174603,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Wir müssen das haben.",
+   "cer": 0.0,
+   "ms": 962.7811000027577
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Wie lange noch zum Aufbruch?",
+    "cer": 0.95,
+    "ms": 1004.8139000064111
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wir müssen das...",
+    "cer": 0.3,
+    "ms": 949.4421999988845
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wir müssen das haben.",
+    "cer": 0.0,
+    "ms": 960.7983999958378
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wir müssen das haben.",
+    "cer": 0.0,
+    "ms": 965.1693000050727
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Die Polizei hat dem bewaffneten Räuber in den Kopf geschossen; er war fast sofort tot.",
+  "synth_ms": 245.27629999647615,
+  "dur": 4.574331065759637,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Die Polizei hat den bewaffneten Räuber in den Kopf geschossen. Er war fast sofort tot.",
+   "cer": 0.011904761904761904,
+   "ms": 1199.0206999980728
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wir haben überhaupt nichts bekommen.",
+    "cer": 0.7857142857142857,
+    "ms": 985.6498000008287
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Die Polizei hat den bewaffneten Räuber in den Kopf geschockt.",
+    "cer": 0.32142857142857145,
+    "ms": 1131.2088999984553
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Die Polizei hat den bewaffneten Räuber in den Kopf geschossen. Er war fast sofort tot.",
+    "cer": 0.011904761904761904,
+    "ms": 1208.9819999964675
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Die Polizei hat den bemerkten Rauber in den Kopf geschossen. Er war fast sofort tot.",
+    "cer": 0.09523809523809523,
+    "ms": 1283.0294000013964
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ich vergesse manchmal, was ich gelernt habe.",
+  "synth_ms": 137.3855999991065,
+  "dur": 2.391655328798186,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Ich vergesse manchmal, was ich gelernt habe.",
+   "cer": 0.0,
+   "ms": 1230.2385000002687
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ich komme aus Wellington, der Hauptstadt Neuselands.",
+    "cer": 0.9285714285714286,
+    "ms": 1097.9796999963582
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ich vergesse manchmal was...",
+    "cer": 0.40476190476190477,
+    "ms": 1026.5692999964813
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ich vergesse manchmal, was ich gelernt habe.",
+    "cer": 0.0,
+    "ms": 1060.732600002666
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ich vergesse manchmal, was ich gelernt habe.",
+    "cer": 0.0,
+    "ms": 1070.0360999981058
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Das ließ mich zögern.",
+  "synth_ms": 78.17780000186758,
+  "dur": 1.4048072562358276,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Das ließ mich zögern.",
+   "cer": 0.0,
+   "ms": 1106.6027999986545
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Bitte erinnere dich, den Brief auf deinem Heimweg einzwerfen.",
+    "cer": 2.35,
+    "ms": 1174.2568999979994
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das ließ mich zu...",
+    "cer": 0.25,
+    "ms": 996.0537999941153
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Das ließ mich zögern.",
+    "cer": 0.0,
+    "ms": 1032.5626999983797
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Das Lins nicht zögern.",
+    "cer": 0.2,
+    "ms": 1028.2468000004883
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Die Hauptstadt Nordkoreas ist Pjöngjang.",
+  "synth_ms": 120.19880000298144,
+  "dur": 2.391655328798186,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Die Hauptstadt Nordkoreas ist Pyongyang.",
+   "cer": 0.07692307692307693,
+   "ms": 1110.8645999993314
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Es scheint, dass sie uns verehrt haben.",
+    "cer": 0.8717948717948718,
+    "ms": 1106.4637000017683
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Die Hauptstadt Nordkorea",
+    "cer": 0.38461538461538464,
+    "ms": 1001.0115000040969
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Die Hauptstadt Nordkoreas ist Pionieren.",
+    "cer": 0.1794871794871795,
+    "ms": 1076.2815999987652
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Die Hauptstadt Nordkoreas ist Pyeong-Yang.",
+    "cer": 0.1282051282051282,
+    "ms": 1110.8413000038126
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wenn du die Fenster schlössest, kämen uns nicht so viele Mücken ins Haus!",
+  "synth_ms": 204.6524000033969,
+  "dur": 3.436553287981859,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Wenn du die Fenster schlüsst, kämen uns nicht zu viele Mücken ins Haus.",
+   "cer": 0.07042253521126761,
+   "ms": 1254.8335999963456
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das war ein Abrillschatz.",
+    "cer": 0.8309859154929577,
+    "ms": 1045.3304999973625
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wenn du die Fenster schlüsselst, kämen uns...",
+    "cer": 0.4647887323943662,
+    "ms": 1236.0542000023997
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wenn du die Fenster schlüsst, kämen uns nicht zu viele Mücken ins Haus.",
+    "cer": 0.07042253521126761,
+    "ms": 1383.66159999714
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wenn du die Fenster schlössest, käme uns nicht zu viele Möpen ins Haus.",
+    "cer": 0.08450704225352113,
+    "ms": 1300.8955999976024
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Das Kleinhirn braucht eine ununterbrochene Versorgung mit Blut.",
+  "synth_ms": 218.0776999957743,
+  "dur": 3.5294331065759637,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Das Kleinhirn braucht eine ununterbrochene Versorgung mit Blut.",
+   "cer": 0.0,
+   "ms": 1341.9708000001265
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Bitte sage mir, was ich falsch mache.",
+    "cer": 0.8064516129032258,
+    "ms": 1092.284500002279
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Das Kleinherren braucht eine Ununterbruch.",
+    "cer": 0.43548387096774194,
+    "ms": 1112.308399999165
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Das Kleinhern braucht eine ununterbrochene Versorgung mit Flug.",
+    "cer": 0.04838709677419355,
+    "ms": 1253.9494999946328
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Das Kleinen braucht eine ununterbrochene Versorgung mit Blut.",
+    "cer": 0.04838709677419355,
+    "ms": 1182.845900002576
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wie lange noch zum Aufbruch?",
+  "synth_ms": 100.35529999731807,
+  "dur": 1.6253968253968254,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Wie lange noch zum Aufbruch?",
+   "cer": 0.0,
+   "ms": 1087.4831000037375
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Sie hat große Brüste.",
+    "cer": 0.7407407407407407,
+    "ms": 1031.8009999973583
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wie lange noch zum...",
+    "cer": 0.3333333333333333,
+    "ms": 997.2597999949357
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wie lange wir noch zum Aufbruch?",
+    "cer": 0.14814814814814814,
+    "ms": 1046.9167999981437
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wir lernen noch zum Aufbruch.",
+    "cer": 0.18518518518518517,
+    "ms": 1065.8830000029411
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Wir haben überhaupt nichts bekommen.",
+  "synth_ms": 103.03790000034496,
+  "dur": 1.7182766439909296,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Wir haben überhaupt nichts bekommen.",
+   "cer": 0.0,
+   "ms": 1002.0578000039677
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ich hätte heute Abend Lust auf Pizza.",
+    "cer": 0.8571428571428571,
+    "ms": 1025.5070999992313
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Wir haben überhaupt nichts...",
+    "cer": 0.2571428571428571,
+    "ms": 1049.9321999959648
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Wir haben überhaupt nichts bekommen.",
+    "cer": 0.0,
+    "ms": 1010.780500000692
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Wir haben überhaupt nichts bekommen.",
+    "cer": 0.0,
+    "ms": 990.9899999984191
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Ich komme aus Wellington, der Hauptstadt Neuseelands.",
+  "synth_ms": 170.04309999902034,
+  "dur": 2.8560544217687074,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Ich komme aus Wellington, der Hauptstadt Neuselands.",
+   "cer": 0.0196078431372549,
+   "ms": 1099.9031999963336
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Mein Freund sah kaum auf, als ich eintrat.",
+    "cer": 0.8235294117647058,
+    "ms": 1176.1925999962841
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ich komme aus Wellington.",
+    "cer": 0.5294117647058824,
+    "ms": 1015.2710999973351
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Ich komme aus Wellingtonen der Hauptstadt Neuse-Land.",
+    "cer": 0.0784313725490196,
+    "ms": 1146.2554000027012
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ich komme aus Wellington, der Hauptstadt Neuse-Lanz.",
+    "cer": 0.058823529411764705,
+    "ms": 1123.0138000028091
+   }
+  }
+ },
+ {
+  "lang": "de",
+  "text": "Bitte erinnere dich, den Brief auf deinem Heimweg einzuwerfen.",
+  "synth_ms": 267.7572000029613,
+  "dur": 3.378503401360544,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Bitte erinnere dich, den Brief auf deinem Heimweg einzwerfen.",
+   "cer": 0.016666666666666666,
+   "ms": 1172.1289999986766
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Das zugrunde liegende Problem ist nicht verschwunden.",
+    "cer": 0.7333333333333333,
+    "ms": 1136.4603999973042
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Bitte erinnere Dich den Brief auf Dein",
+    "cer": 0.36666666666666664,
+    "ms": 1062.324799997441
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bitte erinnere Dich, den Brief auf Deinem Heimweg einzwerfen.",
+    "cer": 0.016666666666666666,
+    "ms": 1181.6966000042157
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bitte erinnere dich, den Brief auf deinem Rehmenweg einzugärfen.",
+    "cer": 0.1,
+    "ms": 1186.3097000023117
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Él se va a pescar todas las semanas.",
+  "synth_ms": 141.18139999482082,
+  "dur": 2.403265306122449,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "él se va a pescar todas las semanas.",
+   "cer": 0.0,
+   "ms": 1075.4383000021335
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "No quiero comer arroz cocido.",
+    "cer": 0.8285714285714286,
+    "ms": 1018.5591999979806
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "él se va a pescar todas las",
+    "cer": 0.22857142857142856,
+    "ms": 1008.4569999962696
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "y se va a pescar todas las semanas",
+    "cer": 0.05714285714285714,
+    "ms": 1025.8296000029077
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "él se va a pescar todas las semanas",
+    "cer": 0.0,
+    "ms": 1026.1164999974426
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "¿Cómo funciona un marcapasos?",
+  "synth_ms": 128.61829999746988,
+  "dur": 1.8459863945578232,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "¿Cómo funcionan los macapasos?",
+   "cer": 0.18518518518518517,
+   "ms": 1034.2909000028158
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Su computador se reiniciará varias veces durante la instalación.",
+    "cer": 1.7777777777777777,
+    "ms": 1094.6444000001065
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "como funciona un macabro.",
+    "cer": 0.2222222222222222,
+    "ms": 994.9352999974508
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "¿Cómo funciona un macapasos?",
+    "cer": 0.037037037037037035,
+    "ms": 1021.386699998402
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "con funcionar un macapasos.",
+    "cer": 0.18518518518518517,
+    "ms": 1016.1160999996355
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Ella saltó de su silla.",
+  "synth_ms": 114.18630000116536,
+  "dur": 1.6370068027210884,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "ella saltó de su silla.",
+   "cer": 0.0,
+   "ms": 1004.4378000020515
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Acciones harlan más fuerte que las palargas. Deja de quejarte y hazlo.",
+    "cer": 2.4545454545454546,
+    "ms": 1190.6031000035
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "ella es alto de su...",
+    "cer": 0.4090909090909091,
+    "ms": 974.2865000007441
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "ella saltó de su silla",
+    "cer": 0.0,
+    "ms": 987.5135999973281
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ella saltó de su silla.",
+    "cer": 0.0,
+    "ms": 1000.8132000002661
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Ella me ha enviado una solicitud de amistad.",
+  "synth_ms": 184.10450000374112,
+  "dur": 2.4961451247165534,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Ella me ha enviado una solicitud de amistad.",
+   "cer": 0.0,
+   "ms": 1087.117600000056
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Me niego a hablar contigo.",
+    "cer": 0.7441860465116279,
+    "ms": 989.3035999994026
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Ella me ha enviado una solicitud",
+    "cer": 0.2558139534883721,
+    "ms": 1015.7002999985707
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "ella me ha enviado una solicitud de amistad",
+    "cer": 0.0,
+    "ms": 1070.6477999992785
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Ella me ha enviado una solicitud de amistad.",
+    "cer": 0.0,
+    "ms": 1086.2984999985201
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Eres una gatita tan linda.",
+  "synth_ms": 107.8302999958396,
+  "dur": 1.822766439909297,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Eres una gatita tan linda.",
+   "cer": 0.0,
+   "ms": 1020.3164000049583
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "No lo sé con seguridad.",
+    "cer": 0.8,
+    "ms": 980.5523000031826
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Eres una gatita tan...",
+    "cer": 0.24,
+    "ms": 991.3422000026912
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "eres una gatita tan linda",
+    "cer": 0.0,
+    "ms": 991.7846999960602
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Eres una actividad tan linda.",
+    "cer": 0.24,
+    "ms": 1018.1040999959805
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "El párroco le dio la hostia al moribundo.",
+  "synth_ms": 169.2652999990969,
+  "dur": 2.6238548752834467,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "El parroco le dio la hostia al moribundo.",
+   "cer": 0.025,
+   "ms": 1090.7182000009925
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Nacía el 4 de junio de 1974.",
+    "cer": 1.125,
+    "ms": 1052.7619000058621
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "el parco le dio la hostia",
+    "cer": 0.4,
+    "ms": 1042.6494999992428
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "El paroco le dio la hostia al moribundo",
+    "cer": 0.05,
+    "ms": 1129.6491000030073
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "El paro conedió la hostia al moribundo.",
+    "cer": 0.175,
+    "ms": 1280.411699997785
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Presiento que algo va mal.",
+  "synth_ms": 146.8867000003229,
+  "dur": 1.9504761904761905,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Presiento que algo va mal.",
+   "cer": 0.0,
+   "ms": 1054.8535000052652
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Me estoy convirtiendo en un verdadero hombre.",
+    "cer": 1.28,
+    "ms": 1254.0835000036168
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "presento que algo",
+    "cer": 0.32,
+    "ms": 967.0967999991262
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "presento que algo va mal",
+    "cer": 0.04,
+    "ms": 981.3742999976967
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "presento que algo va mal",
+    "cer": 0.04,
+    "ms": 1013.5519000032218
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "No quiero comer arroz cocido.",
+  "synth_ms": 116.82730000029551,
+  "dur": 1.8924263038548752,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "No quiero comer arroz cocido.",
+   "cer": 0.0,
+   "ms": 1018.8913000019966
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Mi escuela está cerca de la estación.",
+    "cer": 0.9642857142857143,
+    "ms": 1025.6004999973811
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "No quiero comer arroz.",
+    "cer": 0.25,
+    "ms": 1016.3002000044798
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "No quiero comer arroz cocido.",
+    "cer": 0.0,
+    "ms": 1015.3940000018338
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "No quiero comer arroz cocido.",
+    "cer": 0.0,
+    "ms": 1008.346700000402
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Su computador se reiniciará varias veces durante la instalación.",
+  "synth_ms": 208.61169999989215,
+  "dur": 3.308843537414966,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Su computador se reiniciará varias veces durante la instalación.",
+   "cer": 0.0,
+   "ms": 1094.3561999956728
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tomás dijo que tenía miedo.",
+    "cer": 0.8095238095238095,
+    "ms": 1002.1825000003446
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "su computador se reiniciará varias veces",
+    "cer": 0.36507936507936506,
+    "ms": 1026.1884999999893
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Su computador se reiniciará varias veces durante la instalación.",
+    "cer": 0.0,
+    "ms": 1099.724799998512
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Su computador se reiniciará varias veces durante la instalación.",
+    "cer": 0.0,
+    "ms": 1121.5818999990006
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Acciones hablan más fuerte que las palabras. Deja de quejarte y hazlo.",
+  "synth_ms": 299.9171999981627,
+  "dur": 4.562721088435374,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Acciones harlan más fuerte que las palargas. Deja de quejarte y hazlo.",
+   "cer": 0.04411764705882353,
+   "ms": 1213.1716000003507
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tampoco tendrá que parar las hamburguesas.",
+    "cer": 0.7352941176470589,
+    "ms": 1168.0169999963255
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "acciones harlan más fuerte que las palabras.",
+    "cer": 0.38235294117647056,
+    "ms": 1045.4513000004226
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "acciones harlan más fuerte que las palabras deja de quejarte y hazlo",
+    "cer": 0.014705882352941176,
+    "ms": 1134.1933000003337
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "acciones hablan más fuerte que las palabras deja de quejarte y hazlo",
+    "cer": 0.0,
+    "ms": 1131.7414000004646
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "¡Me niego a hablar contigo!",
+  "synth_ms": 134.2865000042366,
+  "dur": 1.8692063492063493,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Me niego a hablar contigo.",
+   "cer": 0.0,
+   "ms": 996.3816000017687
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Dame el libro de Portugues.",
+    "cer": 0.8,
+    "ms": 1001.4761000056751
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Me niego a hablar con...",
+    "cer": 0.16,
+    "ms": 984.0993000034359
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "me niego a hablar contigo",
+    "cer": 0.0,
+    "ms": 988.2404999952996
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "¡Me llevo hablar contigo!",
+    "cer": 0.2,
+    "ms": 1008.6299000031431
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "No lo sé con seguridad.",
+  "synth_ms": 107.23909999796888,
+  "dur": 1.6021768707482993,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "No lo sé con seguridad.",
+   "cer": 0.0,
+   "ms": 980.4218999997829
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "a esa primera letra del alfabeto.",
+    "cer": 1.2272727272727273,
+    "ms": 1047.0700000005309
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "No lo sé con seguro.",
+    "cer": 0.18181818181818182,
+    "ms": 980.1605000029667
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "No lo sé con seguridad.",
+    "cer": 0.0,
+    "ms": 980.4715999998734
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "No lo sé con seguridad.",
+    "cer": 0.0,
+    "ms": 979.3665000033798
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Nací el 4 de junio de 1974.",
+  "synth_ms": 192.9632000028505,
+  "dur": 3.2624036281179136,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Nacía el 4 de junio de 1974.",
+   "cer": 0.01694915254237288,
+   "ms": 1049.7118000057526
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Vive en el quinto carajo.",
+    "cer": 0.7288135593220338,
+    "ms": 1003.6554999969667
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Nacía el 4 de junio de 1990",
+    "cer": 0.22033898305084745,
+    "ms": 1028.2273000048008
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Nací el 4 de junio de 1974",
+    "cer": 0.0,
+    "ms": 1034.3933000040124
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Nací el 4 de junio de 1974.",
+    "cer": 0.0,
+    "ms": 1045.813899996574
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Me estoy convirtiendo en un verdadero hombre.",
+  "synth_ms": 148.780399998941,
+  "dur": 2.48453514739229,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Me estoy convirtiendo en un verdadero hombre.",
+   "cer": 0.0,
+   "ms": 1042.567099997541
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Haga lo que haga lo hace bien.",
+    "cer": 0.7954545454545454,
+    "ms": 1018.2978000011644
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "me estoy convirtiendo en un...",
+    "cer": 0.38636363636363635,
+    "ms": 1107.4154999951134
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Me estoy convirtiendo en un verdadero hombre.",
+    "cer": 0.0,
+    "ms": 1142.7509000059217
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Me estoy convirtiendo en un verdadero hombre.",
+    "cer": 0.0,
+    "ms": 1119.422999996459
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Mi escuela está cerca de la estación.",
+  "synth_ms": 118.62069999915548,
+  "dur": 1.9620861678004535,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Mi escuela está cerca de la estación.",
+   "cer": 0.0,
+   "ms": 1118.406599998707
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "El salió de la oscuridad hacia la luz.",
+    "cer": 0.8055555555555556,
+    "ms": 1143.1956000014907
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Mi escuela está cerca de...",
+    "cer": 0.3333333333333333,
+    "ms": 1085.1860000038869
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Mi escuela está cerca de la estación.",
+    "cer": 0.0,
+    "ms": 1099.060799999279
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Mi escuela está cerca de la estación.",
+    "cer": 0.0,
+    "ms": 1067.8146999998717
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tomás dijo que tenía miedo.",
+  "synth_ms": 120.0574999966193,
+  "dur": 1.9040362811791383,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tomás dijo que tenía miedo.",
+   "cer": 0.0,
+   "ms": 1096.7490999973961
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Esperemos que eso no vuelva a suceder nunca más.",
+    "cer": 1.3846153846153846,
+    "ms": 1198.3956999974907
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tomás dijo que ten...",
+    "cer": 0.3076923076923077,
+    "ms": 1086.2313000034192
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tomás dijo que tenía miedo.",
+    "cer": 0.0,
+    "ms": 1037.4968999967678
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tomás dijo que tenía miedo.",
+    "cer": 0.0,
+    "ms": 1037.914099993941
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tampoco tendrá que pagar las hamburguesas.",
+  "synth_ms": 169.02899999695364,
+  "dur": 2.4961451247165534,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tampoco tendrá que parar las hamburguesas.",
+   "cer": 0.024390243902439025,
+   "ms": 1129.0241999959107
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "El hombre me acuso de irresponsable.",
+    "cer": 0.8292682926829268,
+    "ms": 1072.3807999966084
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tampoco tendrá que pararlas a...",
+    "cer": 0.3170731707317073,
+    "ms": 1061.8838000009418
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "tampoco tendrá que parar las hamburguesas",
+    "cer": 0.024390243902439025,
+    "ms": 1080.6108000033419
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tampoco tendrá que parar las hamburguesas.",
+    "cer": 0.024390243902439025,
+    "ms": 1194.611499995517
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Dame el libro de portugués.",
+  "synth_ms": 125.6987000015215,
+  "dur": 1.9388662131519274,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Dame el libro de Portugues.",
+   "cer": 0.038461538461538464,
+   "ms": 1071.3572000022396
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Solo unas pocas personas se presentaron a tiempo.",
+    "cer": 1.4615384615384615,
+    "ms": 1152.0951999991667
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Dame el libro de por...",
+    "cer": 0.23076923076923078,
+    "ms": 1041.8939999944996
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Dame el libro de portubes",
+    "cer": 0.11538461538461539,
+    "ms": 1049.2129999984172
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Dame el libro de Portubés.",
+    "cer": 0.07692307692307693,
+    "ms": 1085.2734000000055
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "\"A\" es la primera letra del alfabeto.",
+  "synth_ms": 146.6729999956442,
+  "dur": 2.124625850340136,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "a esa primera letra del alfabeto.",
+   "cer": 0.058823529411764705,
+   "ms": 1142.9677000051015
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Es este tu libro, Mique.",
+    "cer": 0.7647058823529411,
+    "ms": 1134.8804000008386
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "es la primera letra de",
+    "cer": 0.35294117647058826,
+    "ms": 998.9991999973427
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "a esa primera letra del alfabeto",
+    "cer": 0.058823529411764705,
+    "ms": 1147.3370999956387
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "¡A esa es la primera letra del alfabeto!",
+    "cer": 0.11764705882352941,
+    "ms": 1116.7267999990145
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Vive en el quinto carajo.",
+  "synth_ms": 138.7574999971548,
+  "dur": 1.7763265306122449,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Vive en el quinto carajo.",
+   "cer": 0.0,
+   "ms": 1024.8983999990742
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Él ganó la carrera con facilidad.",
+    "cer": 1.125,
+    "ms": 1083.1453000064357
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "vive en el quinto",
+    "cer": 0.2916666666666667,
+    "ms": 992.3128999944311
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "vive en el quinto carajo",
+    "cer": 0.0,
+    "ms": 1008.9896999998018
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Vive en el quinto cagajo.",
+    "cer": 0.041666666666666664,
+    "ms": 1039.443300003768
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Haga lo que haga lo hace bien.",
+  "synth_ms": 109.76320000190753,
+  "dur": 1.8459863945578232,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Haga lo que haga lo hace bien.",
+   "cer": 0.0,
+   "ms": 1111.7573000010452
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tres de los amigos de Tomfueron a la fiesta de María.",
+    "cer": 1.3448275862068966,
+    "ms": 1164.9743000016315
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Háganlo, que háganlo.",
+    "cer": 0.4827586206896552,
+    "ms": 1109.4512999989092
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Haga lo que haga lo hace bien.",
+    "cer": 0.0,
+    "ms": 1092.05070000462
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Hágalo que hágalo hace bien.",
+    "cer": 0.13793103448275862,
+    "ms": 1156.5425000007963
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Él salió de la oscuridad hacia la luz.",
+  "synth_ms": 158.65960000519408,
+  "dur": 2.5425850340136056,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "El salió de la oscuridad hacia la luz.",
+   "cer": 0.02702702702702703,
+   "ms": 1105.9956000026432
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tengo una maceta con planta de orégano en midormitorio.",
+    "cer": 1.162162162162162,
+    "ms": 1216.2029999963124
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "El salió de la oscuridad",
+    "cer": 0.3783783783783784,
+    "ms": 1031.6768999982742
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "El salió de la oscuridad hacia la luz.",
+    "cer": 0.02702702702702703,
+    "ms": 1115.432899998268
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "El salió de la oscuridad hacia la luz.",
+    "cer": 0.02702702702702703,
+    "ms": 1181.6424999997253
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Esperemos que eso no vuelva a suceder nunca más.",
+  "synth_ms": 167.0804999957909,
+  "dur": 2.8328344671201813,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Esperemos que eso no vuelva a suceder nunca más.",
+   "cer": 0.0,
+   "ms": 1104.384199999913
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Todos ustedes hicieron un buen trabajo.",
+    "cer": 0.7446808510638298,
+    "ms": 1279.0336000034586
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Esperemos que eso no vuelva a suceder.",
+    "cer": 0.2127659574468085,
+    "ms": 1719.7706000006292
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Esperemos que eso no vuelva a suceder nunca más.",
+    "cer": 0.0,
+    "ms": 2231.386500003282
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Esperemos que eso no vuelva a suceder nunca más.",
+    "cer": 0.0,
+    "ms": 1748.7340000006952
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "El hombre me acusó de irresponsable.",
+  "synth_ms": 147.19560000230558,
+  "dur": 2.136235827664399,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "El hombre me acuso de irresponsable.",
+   "cer": 0.02857142857142857,
+   "ms": 1296.8131000016
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Bueno, solo tienes que pedirle su ayuda.",
+    "cer": 0.8285714285714286,
+    "ms": 1274.2436999978963
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "El hombre me puso de ir...",
+    "cer": 0.4,
+    "ms": 1390.251700002409
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "El hombre me acuso de irresponsarle.",
+    "cer": 0.05714285714285714,
+    "ms": 1124.6734999949695
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "El hombre me acuso de irresponsable.",
+    "cer": 0.02857142857142857,
+    "ms": 1134.7104000014951
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Sólo unas pocas personas se presentaron a tiempo.",
+  "synth_ms": 197.78429999860236,
+  "dur": 3.1346938775510202,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Solo unas pocas personas se presentaron a tiempo.",
+   "cer": 0.020833333333333332,
+   "ms": 1158.8811999972677
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Los primeros serán los últimos.",
+    "cer": 0.6041666666666666,
+    "ms": 1148.3674999981304
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "solo unas pocas personas se presentan.",
+    "cer": 0.25,
+    "ms": 1220.7956999991438
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Solo unas pocas personas se presentaron a tiempo.",
+    "cer": 0.020833333333333332,
+    "ms": 1231.8529999974999
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Solo unas pocas personas se presentaron a tiempo.",
+    "cer": 0.020833333333333332,
+    "ms": 1259.6964000040316
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "¿Es este tu libro, Mike?",
+  "synth_ms": 102.23380000388715,
+  "dur": 1.7298866213151927,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Es este tu libro, Mique.",
+   "cer": 0.09523809523809523,
+   "ms": 1095.2930999992532
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tom explicó como fue que perdió el dinero.",
+    "cer": 1.4761904761904763,
+    "ms": 1185.726399999112
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Es este tu libro.",
+    "cer": 0.23809523809523808,
+    "ms": 1071.853800000099
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1218.348900001729
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Es este tu libro, mí que.",
+    "cer": 0.19047619047619047,
+    "ms": 1213.5999000020092
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Él ganó la carrera con facilidad.",
+  "synth_ms": 136.64129999961006,
+  "dur": 2.2058956916099772,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Él ganó la carrera con facilidad.",
+   "cer": 0.0,
+   "ms": 1348.8987000018824
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "En Colombia prevalecen las costumbres católicas.",
+    "cer": 1.03125,
+    "ms": 1670.0783999986015
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "El ganó la carrera con",
+    "cer": 0.34375,
+    "ms": 1265.9553999983473
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "El ganó la carrera con facilidad.",
+    "cer": 0.03125,
+    "ms": 1441.2245999992592
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Él ganó la carrera con facilidad.",
+    "cer": 0.0,
+    "ms": 1357.0649999965099
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tres de los amigos de Tom fueron a la fiesta de María.",
+  "synth_ms": 166.42780000256607,
+  "dur": 2.7399546485260773,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tres de los amigos de Tomfueron a la fiesta de María.",
+   "cer": 0.018867924528301886,
+   "ms": 1684.7970000017085
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Me duele mucho en el brazo que me pegaste.",
+    "cer": 0.6981132075471698,
+    "ms": 1342.988600001263
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "3 de los amigos de Tomfueron a la...",
+    "cer": 0.32075471698113206,
+    "ms": 1267.7765999978874
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "3 de los amigos de Tomfueron a la fiesta de María",
+    "cer": 0.018867924528301886,
+    "ms": 1226.1456999985967
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tres de los amigos de Tomfueron a la fiesta de María.",
+    "cer": 0.018867924528301886,
+    "ms": 1360.8553999947617
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tengo una maceta con planta de orégano en mi dormitorio.",
+  "synth_ms": 183.0721000005724,
+  "dur": 3.053424036281179,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tengo una maceta con planta de orégano en midormitorio.",
+   "cer": 0.01818181818181818,
+   "ms": 1207.8802999967593
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Un frasco de champú cuesta tanto como un tubo de pasta dentífica.",
+    "cer": 0.9090909090909091,
+    "ms": 1176.3771999976598
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tengo una maceta con planta de orégano",
+    "cer": 0.3090909090909091,
+    "ms": 1060.3551999956835
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Tengo una maceta con planta de orégano en mi dormitorio.",
+    "cer": 0.0,
+    "ms": 1147.3994000043604
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tengo una maceta con planta de orégano en midormitorio.",
+    "cer": 0.01818181818181818,
+    "ms": 1143.6460000040825
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Todos ustedes hicieron un buen trabajo.",
+  "synth_ms": 130.41990000056103,
+  "dur": 2.2871655328798184,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Todos ustedes hicieron un buen trabajo.",
+   "cer": 0.0,
+   "ms": 1046.1520999961067
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Él cambió su dirección.",
+    "cer": 0.8947368421052632,
+    "ms": 1020.6105000033858
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Todos ustedes hicieron un...",
+    "cer": 0.34210526315789475,
+    "ms": 1030.813900004432
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Todos ustedes hicieron un buen trabajo.",
+    "cer": 0.0,
+    "ms": 1075.6897000028403
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Todos ustedes hicieron un buen trabajo.",
+    "cer": 0.0,
+    "ms": 1066.7190000021947
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Bueno, solo tienes que pedirle su ayuda.",
+  "synth_ms": 124.23729999864008,
+  "dur": 2.3336054421768706,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Bueno, solo tienes que pedirle su ayuda.",
+   "cer": 0.0,
+   "ms": 1064.6150000029593
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "No puedo traducir sin comprender.",
+    "cer": 0.8157894736842105,
+    "ms": 1057.1551999964868
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Bueno, solo tienes que pedir...",
+    "cer": 0.2894736842105263,
+    "ms": 1134.4019000025582
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Bueno, solo tienes que pedirle su ayuda.",
+    "cer": 0.0,
+    "ms": 1162.7960999976494
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Bueno, solo tienes que pedir tu de su ayuda.",
+    "cer": 0.13157894736842105,
+    "ms": 1119.3312000032165
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Los primeros serán los últimos.",
+  "synth_ms": 121.68970000493573,
+  "dur": 2.1130158730158732,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Los primeros serán los últimos.",
+   "cer": 0.0,
+   "ms": 1093.008900003042
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Las cajas son rectambulares y no cuadradas.",
+    "cer": 1.0666666666666667,
+    "ms": 1184.73630000517
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Los primeros eran los...",
+    "cer": 0.3333333333333333,
+    "ms": 1088.8781999965431
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Los primeros serán los últimos.",
+    "cer": 0.0,
+    "ms": 1059.9685000051977
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Los primeros serán los últimos.",
+    "cer": 0.0,
+    "ms": 1086.6832999963663
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tom explicó como fue que perdió el dinero.",
+  "synth_ms": 152.0380000001751,
+  "dur": 2.5193650793650795,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom explicó como fue que perdió el dinero.",
+   "cer": 0.0,
+   "ms": 1167.8714000008767
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Tom cree que María no volverá nunca.",
+    "cer": 0.7560975609756098,
+    "ms": 1132.9601000034017
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Todo me explicó como fue que par...",
+    "cer": 0.43902439024390244,
+    "ms": 1030.1470999984303
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Yo me explico como fue que perdió el dinero",
+    "cer": 0.0975609756097561,
+    "ms": 1065.69060000038
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Tom explicó como fue que perdió el dinero.",
+    "cer": 0.0,
+    "ms": 1172.857199999271
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "En Colombia prevalecen las costumbres católicas.",
+  "synth_ms": 208.22639999823878,
+  "dur": 3.1346938775510202,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "En Colombia prevalecen las costumbres católicas.",
+   "cer": 0.0,
+   "ms": 1121.8432999958168
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "él se va a pescar todas las semanas.",
+    "cer": 0.723404255319149,
+    "ms": 1129.596799997671
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "En Colombia prevalecen las costumbres",
+    "cer": 0.2127659574468085,
+    "ms": 1047.450399993977
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "En Colombia prevalecen las costumbres católicas.",
+    "cer": 0.0,
+    "ms": 1107.6476000016555
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "En Colombia prevalecen las costumbres católicas.",
+    "cer": 0.0,
+    "ms": 1108.6768000022857
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Me duele mucho en el brazo que me pegaste.",
+  "synth_ms": 158.7050999951316,
+  "dur": 2.391655328798186,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Me duele mucho en el brazo que me pegaste.",
+   "cer": 0.0,
+   "ms": 1341.231099999277
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "¿Cómo funcionan los macapasos?",
+    "cer": 0.7317073170731707,
+    "ms": 1200.8974999989732
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Me duele mucho en el brazo.",
+    "cer": 0.36585365853658536,
+    "ms": 1098.410699996748
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Me duele mucho en el brazo que me pegaste.",
+    "cer": 0.0,
+    "ms": 1259.1371999951662
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "me duele mucho en el brazo que me pegaste.",
+    "cer": 0.0,
+    "ms": 1260.158600001887
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Un frasco de champú cuesta tanto como un tubo de pasta dentífrica.",
+  "synth_ms": 211.95980000629788,
+  "dur": 3.633922902494331,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Un frasco de champú cuesta tanto como un tubo de pasta dentífica.",
+   "cer": 0.015384615384615385,
+   "ms": 1375.320399994962
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "ella saltó de su silla.",
+    "cer": 0.8,
+    "ms": 1049.635199997283
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Un frasco de champú cuesta tanto como un tubo",
+    "cer": 0.3076923076923077,
+    "ms": 1187.4810000008438
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Un frasco de champú cuesta tanto como un tubo de pasta dentífica.",
+    "cer": 0.015384615384615385,
+    "ms": 1388.8634999966598
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Un frasco de champú cuesta tanto como un tubo de pasta dentífica.",
+    "cer": 0.015384615384615385,
+    "ms": 1291.7145999963395
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Él cambió su dirección.",
+  "synth_ms": 98.48790000251029,
+  "dur": 1.7647165532879818,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Él cambió su dirección.",
+   "cer": 0.0,
+   "ms": 1025.6339999978081
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Ella me ha enviado una solicitud de amistad.",
+    "cer": 1.5454545454545454,
+    "ms": 1222.7473000020836
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "el cambió su de",
+    "cer": 0.36363636363636365,
+    "ms": 1019.1899000055855
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "el cambio su dirección",
+    "cer": 0.09090909090909091,
+    "ms": 1060.9365999989677
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Él cambió su dirección.",
+    "cer": 0.0,
+    "ms": 1024.791700001515
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "No puedo traducir sin comprender.",
+  "synth_ms": 112.43960000138031,
+  "dur": 2.2058956916099772,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "No puedo traducir sin comprender.",
+   "cer": 0.0,
+   "ms": 1053.9998000022024
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Eres una gatita tan linda.",
+    "cer": 0.78125,
+    "ms": 1030.24639999785
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "No puedo traducir sin",
+    "cer": 0.34375,
+    "ms": 1056.4238999941153
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "No puedo traducir sin comprender.",
+    "cer": 0.0,
+    "ms": 1042.8201999966404
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "No puedo traducir sin comprender.",
+    "cer": 0.0,
+    "ms": 1136.4040000044042
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Las cajas son rectangulares y no cuadradas.",
+  "synth_ms": 151.48150000459282,
+  "dur": 3.053424036281179,
+  "split": "dev",
+  "clean": {
+   "signal": [],
+   "hyp": "Las cajas son rectambulares y no cuadradas.",
+   "cer": 0.047619047619047616,
+   "ms": 1203.175900001952
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "El parroco le dio la hostia al moribundo.",
+    "cer": 0.8095238095238095,
+    "ms": 1122.0755000031204
+   },
+   "cut_off": {
+    "signal": [],
+    "hyp": "Las cajas son rectangulares",
+    "cer": 0.35714285714285715,
+    "ms": 1071.4388000051258
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "Las cajas son rectangulares y no cuadradas.",
+    "cer": 0.0,
+    "ms": 1092.051799998444
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "Las cajas son rectangulares y no cuadradas.",
+    "cer": 0.0,
+    "ms": 1061.9727000012062
+   }
+  }
+ },
+ {
+  "lang": "es",
+  "text": "Tom cree que María no volverá nunca.",
+  "synth_ms": 108.7686000028043,
+  "dur": 1.9969160997732427,
+  "split": "test",
+  "clean": {
+   "signal": [],
+   "hyp": "Tom cree que María no volverá nunca.",
+   "cer": 0.0,
+   "ms": 1023.9404999956605
+  },
+  "faults": {
+   "wrong_line": {
+    "signal": [],
+    "hyp": "Presiento que algo va mal.",
+    "cer": 0.7428571428571429,
+    "ms": 1035.150399999111
+   },
+   "cut_off": {
+    "signal": [
+     "speech_rate"
+    ],
+    "hyp": "Tom cree que Mariano ha vol-",
+    "cer": 0.4,
+    "ms": 1026.0598000022583
+   },
+   "silent": {
+    "signal": [
+     "silent"
+    ],
+    "hyp": "",
+    "cer": 1.0,
+    "ms": 1074.9924999981886
+   },
+   "clipped": {
+    "signal": [
+     "clipped"
+    ],
+    "hyp": "¿Tú aun crees que Mariano volverá nunca?",
+    "cer": 0.22857142857142856,
+    "ms": 1092.6450999977533
+   }
+  }
+ }
+]

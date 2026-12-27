@@ -1,0 +1,310 @@
+{
+ "raw": {
+  "kept": 1,
+  "n": 36,
+  "failures": [
+   [
+    "vi",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Tôi là Miro, anh có muốn cùng tôi khám phá rừng không?"
+   ],
+   [
+    "vi",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Chào buổi sáng, cậu đã ngủ ngon không?"
+   ],
+   [
+    "vi",
+    "Look who is here! It's {child_name}!",
+    "Nhìn xem ai ở đây!"
+   ],
+   [
+    "vi",
+    "Can you find {count} acorns under the big tree?",
+    "Anh có thể tìm thấy những con đậu dưới cái cây lớn không?"
+   ],
+   [
+    "vi",
+    "You need {count} more stars to finish this picture.",
+    "Bạn cần nhiều ngôi sao hơn để hoàn thành bức ảnh này."
+   ],
+   [
+    "vi",
+    "Well done, {child_name}! You found all {count} acorns.",
+    "Anh đã tìm thấy tất cả những con đậu."
+   ],
+   [
+    "vi",
+    "You solved the puzzle in {count} minutes!",
+    "Anh giải được câu đố chỉ trong vài phút!"
+   ],
+   [
+    "vi",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Anh đã chơi được vài phút rồi."
+   ],
+   [
+    "fr",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Je suis Miro, tu veux explorer la forêt avec moi ?"
+   ],
+   [
+    "fr",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Bonjour, vous avez bien dormi ?"
+   ],
+   [
+    "fr",
+    "See you tomorrow, {child_name}!",
+    "On se voit demain !"
+   ],
+   [
+    "fr",
+    "Look who is here! It's {child_name}!",
+    "Regardez qui est là, c'est l'enfant !"
+   ],
+   [
+    "fr",
+    "Can you find {count} acorns under the big tree?",
+    "Pouvez-vous trouver des écornes sous le grand arbre ?"
+   ],
+   [
+    "fr",
+    "You need {count} more stars to finish this picture.",
+    "Vous avez besoin de plus d'étoiles pour finir ce film."
+   ],
+   [
+    "fr",
+    "Well done, {child_name}! You found all {count} acorns.",
+    "Bien fait, tu as trouvé tous les acorns."
+   ],
+   [
+    "fr",
+    "You solved the puzzle in {count} minutes!",
+    "Vous avez résolu le puzzle en quelques minutes !"
+   ],
+   [
+    "fr",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Vous jouez depuis quelques minutes, il est temps de faire une pause."
+   ],
+   [
+    "de",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Ich bin Miro, willst du mit mir den Wald erkunden?"
+   ],
+   [
+    "de",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Guten Morgen, hast du gut geschlafen?"
+   ],
+   [
+    "de",
+    "See you tomorrow, {child_name}!",
+    "Wir sehen uns morgen."
+   ],
+   [
+    "de",
+    "Look who is here! It's {child_name}!",
+    "Sieh mal, wer hier ist!"
+   ],
+   [
+    "de",
+    "Can you find {count} acorns under the big tree?",
+    "Kannst du unter dem großen Baum Eicheln finden?"
+   ],
+   [
+    "de",
+    "You need {count} more stars to finish this picture.",
+    "Du brauchst mehr Sterne, um dieses Bild zu beenden."
+   ],
+   [
+    "de",
+    "Well done, {child_name}! You found all {count} acorns.",
+    "Gut gemacht, du hast alle Eicheln gefunden."
+   ],
+   [
+    "de",
+    "You solved the puzzle in {count} minutes!",
+    "Du hast das Rätsel in nur wenigen Minuten gelöst!"
+   ],
+   [
+    "de",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Du spielst schon seit Minuten."
+   ],
+   [
+    "es",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Hola, soy Miro, ¿quieres explorar el bosque conmigo?"
+   ],
+   [
+    "es",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Buenas mañanas, ¿dormiste bien?"
+   ],
+   [
+    "es",
+    "See you tomorrow, {child_name}!",
+    "¡Nos vemos mañana, niño!"
+   ],
+   [
+    "es",
+    "Look who is here! It's {child_name}!",
+    "¡Mira quién está aquí!"
+   ],
+   [
+    "es",
+    "Can you find {count} acorns under the big tree?",
+    "¿Puedes encontrar acariñas bajo el gran árbol?"
+   ],
+   [
+    "es",
+    "You need {count} more stars to finish this picture.",
+    "Necesitas más estrellas para terminar esta película."
+   ],
+   [
+    "es",
+    "Well done, {child_name}! You found all {count} acorns.",
+    "Bien hecho, has encontrado todas las agujas."
+   ],
+   [
+    "es",
+    "You solved the puzzle in {count} minutes!",
+    "¡Has resuelto el rompecabezas en minutos!"
+   ],
+   [
+    "es",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Has estado jugando desde hace unos minutos. ¡Es hora de un descanso!"
+   ]
+  ]
+ },
+ "tag": {
+  "kept": 23,
+  "n": 36,
+  "failures": [
+   [
+    "vi",
+    "Look who is here! It's {child_name}!",
+    "Nhìn xem ai ở đây!"
+   ],
+   [
+    "vi",
+    "Well done, {child_name}! You found all {count} acorns.",
+    "Được rồi, {child_name}!"
+   ],
+   [
+    "vi",
+    "You solved the puzzle in {count} minutes!",
+    "Anh giải được câu đố trong 10 phút!"
+   ],
+   [
+    "vi",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Anh đã chơi được 20 phút rồi."
+   ],
+   [
+    "fr",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Je suis Miro, tu veux explorer la forêt avec moi ?"
+   ],
+   [
+    "fr",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Vous jouez depuis 20 minutes, il est temps de faire une pause."
+   ],
+   [
+    "de",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Ich bin Miro, willst du mit mir den Wald erkunden?"
+   ],
+   [
+    "de",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Habt ihr gut geschlafen?"
+   ],
+   [
+    "de",
+    "Look who is here! It's {child_name}!",
+    "Sieh mal, wer hier ist!"
+   ],
+   [
+    "de",
+    "You solved the puzzle in {count} minutes!",
+    "Sie haben das Rätsel in 20 Minuten gelöst!"
+   ],
+   [
+    "de",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Du spielst seit 20 Minuten."
+   ],
+   [
+    "es",
+    "Look who is here! It's {child_name}!",
+    "¡Mira quién está aquí!"
+   ],
+   [
+    "es",
+    "You have been playing for {count} minutes. Time for a break!",
+    "Has estado jugando durante 20 minutos. ¡Es hora de un descanso!"
+   ]
+  ]
+ },
+ "natural": {
+  "kept": 27,
+  "n": 36,
+  "failures": [
+   [
+    "vi",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Tôi là Miro, cô có muốn đi khám phá rừng với tôi không?"
+   ],
+   [
+    "vi",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Chào em, em ngủ ngon không?"
+   ],
+   [
+    "vi",
+    "Look who is here! It's {child_name}!",
+    "Nhìn xem ai ở đây!"
+   ],
+   [
+    "fr",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Tu veux explorer la forêt avec moi ?"
+   ],
+   [
+    "fr",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Tu as bien dormi ?"
+   ],
+   [
+    "de",
+    "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+    "Ich bin Miro, willst du mit mir den Wald erkunden?"
+   ],
+   [
+    "de",
+    "Good morning, {child_name}! Did you sleep well?",
+    "Habt ihr gut geschlafen?"
+   ],
+   [
+    "de",
+    "Look who is here! It's {child_name}!",
+    "Sieh mal, wer hier ist!"
+   ],
+   [
+    "es",
+    "Look who is here! It's {child_name}!",
+    "¡Mira quién está aquí!"
+   ]
+  ]
+ },
+ "natural+split": {
+  "kept": 36,
+  "n": 36,
+  "failures": []
+ }
+}

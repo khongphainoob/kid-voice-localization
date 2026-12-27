@@ -1,0 +1,102 @@
+{
+ "_about": "Judged by reading the translation next to the English, before looking at any automatic decision. Listed = must be fixed before release. Drafted by an AI assistant; not yet reviewed by native speakers. address: polite form or a wrong pronoun for a child; meaning: says something else; grammar: broken wording.",
+ "nllb-600M": {
+  "address": [
+   "T01.vi",
+   "T01.fr",
+   "T03.vi",
+   "T05.vi",
+   "T07.fr",
+   "T07.de",
+   "T11.fr",
+   "T11.de",
+   "T11.es",
+   "T13.de",
+   "T14.vi",
+   "T14.fr",
+   "T15.vi",
+   "T16.fr",
+   "T18.vi",
+   "T18.fr",
+   "T19.vi",
+   "T19.fr",
+   "T20.vi",
+   "T20.de",
+   "T21.vi",
+   "T21.fr",
+   "T21.de",
+   "T24.fr",
+   "T24.de",
+   "T24.es",
+   "T25.fr"
+  ],
+  "meaning": [
+   "T02.vi",
+   "T02.fr",
+   "T06.vi",
+   "T06.fr",
+   "T06.de",
+   "T06.es",
+   "T10.vi",
+   "T10.fr",
+   "T10.de",
+   "T10.es",
+   "T12.vi",
+   "T13.es",
+   "T19.de",
+   "T23.vi"
+  ],
+  "grammar": [
+   "T04.es",
+   "T09.fr",
+   "T09.de",
+   "T09.es",
+   "T13.fr",
+   "T23.fr",
+   "T23.de",
+   "T23.es"
+  ]
+ },
+ "gemma3-4b+kid": {
+  "address": [
+   "T10.de"
+  ],
+  "meaning": [
+   "T08.vi",
+   "T10.vi",
+   "T10.fr",
+   "T12.vi",
+   "T20.es",
+   "T23.fr",
+   "T23.es",
+   "T25.de"
+  ],
+  "grammar": [
+   "T03.de",
+   "T04.vi",
+   "T04.de",
+   "T04.es",
+   "T05.fr",
+   "T08.de",
+   "T09.vi",
+   "T12.de"
+  ]
+ },
+ "persona_chat": [
+  "T10.vi",
+  "T10.fr",
+  "T10.de",
+  "T10.es",
+  "T11.vi",
+  "T11.fr",
+  "T11.es",
+  "T17.vi",
+  "T17.fr",
+  "T17.de",
+  "T17.es",
+  "T25.vi",
+  "T25.fr",
+  "T25.de",
+  "T25.es"
+ ]
+}

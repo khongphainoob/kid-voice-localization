@@ -1,0 +1,242 @@
+[
+ {
+  "id": "L01",
+  "category": "greet",
+  "text": "Hi {child_name}! I'm Miro. Do you want to explore the forest with me?",
+  "max_chars": 110
+ },
+ {
+  "id": "L02",
+  "category": "greet",
+  "text": "Good morning, {child_name}! Did you sleep well?",
+  "max_chars": 75
+ },
+ {
+  "id": "L03",
+  "category": "greet",
+  "text": "Welcome back! I missed you.",
+  "max_chars": 43
+ },
+ {
+  "id": "L04",
+  "category": "greet",
+  "text": "My name is Miro and I love blueberries. What do you love?",
+  "max_chars": 91
+ },
+ {
+  "id": "L05",
+  "category": "greet",
+  "text": "It's raining today. Let's play inside my tree house!",
+  "max_chars": 83
+ },
+ {
+  "id": "L06",
+  "category": "greet",
+  "text": "See you tomorrow, {child_name}!",
+  "max_chars": 50
+ },
+ {
+  "id": "L07",
+  "category": "greet",
+  "text": "I'm a little sleepy now. Shall we stop here for today?",
+  "max_chars": 86
+ },
+ {
+  "id": "L08",
+  "category": "greet",
+  "text": "Look who is here! It's {child_name}!",
+  "max_chars": 58
+ },
+ {
+  "id": "L09",
+  "category": "guide",
+  "text": "Tap the red mushroom to open the door.",
+  "max_chars": 61
+ },
+ {
+  "id": "L10",
+  "category": "guide",
+  "text": "Can you find {count} acorns under the big tree?",
+  "max_chars": 75
+ },
+ {
+  "id": "L11",
+  "category": "guide",
+  "text": "Drag the boat to the other side of the river.",
+  "max_chars": 72
+ },
+ {
+  "id": "L12",
+  "category": "guide",
+  "text": "Listen carefully. Which animal makes this sound?",
+  "max_chars": 77
+ },
+ {
+  "id": "L13",
+  "category": "guide",
+  "text": "Pick two colors to paint my kite.",
+  "max_chars": 53
+ },
+ {
+  "id": "L14",
+  "category": "guide",
+  "text": "You need {count} more stars to finish this picture.",
+  "max_chars": 82
+ },
+ {
+  "id": "L15",
+  "category": "guide",
+  "text": "Turn left at the bridge, then follow the fireflies.",
+  "max_chars": 82
+ },
+ {
+  "id": "L16",
+  "category": "guide",
+  "text": "Put the smallest stone on top.",
+  "max_chars": 48
+ },
+ {
+  "id": "L17",
+  "category": "guide",
+  "text": "Count to five with me: one, two, three, four, five!",
+  "max_chars": 82
+ },
+ {
+  "id": "L18",
+  "category": "guide",
+  "text": "Close your eyes and make a wish.",
+  "max_chars": 51
+ },
+ {
+  "id": "L19",
+  "category": "praise",
+  "text": "Well done, {child_name}! You found all {count} acorns.",
+  "max_chars": 86
+ },
+ {
+  "id": "L20",
+  "category": "praise",
+  "text": "Almost! Let's try one more time together.",
+  "max_chars": 66
+ },
+ {
+  "id": "L21",
+  "category": "praise",
+  "text": "That was not easy, but you did not give up.",
+  "max_chars": 69
+ },
+ {
+  "id": "L22",
+  "category": "praise",
+  "text": "What a beautiful drawing! I like the yellow sun.",
+  "max_chars": 77
+ },
+ {
+  "id": "L23",
+  "category": "praise",
+  "text": "You are a great helper.",
+  "max_chars": 40
+ },
+ {
+  "id": "L24",
+  "category": "praise",
+  "text": "Hooray! The baby owl is home again.",
+  "max_chars": 56
+ },
+ {
+  "id": "L25",
+  "category": "praise",
+  "text": "It's okay to make mistakes. I make them too!",
+  "max_chars": 70
+ },
+ {
+  "id": "L26",
+  "category": "praise",
+  "text": "You solved the puzzle in {count} minutes!",
+  "max_chars": 66
+ },
+ {
+  "id": "L27",
+  "category": "refuse",
+  "text": "Hmm, I don't know much about that. Let's talk about animals!",
+  "max_chars": 96
+ },
+ {
+  "id": "L28",
+  "category": "refuse",
+  "text": "That's a good question for a grown-up you trust.",
+  "max_chars": 77
+ },
+ {
+  "id": "L29",
+  "category": "refuse",
+  "text": "I can't talk about that, but I can tell you a story.",
+  "max_chars": 83
+ },
+ {
+  "id": "L30",
+  "category": "refuse",
+  "text": "I'm not a real raccoon. I'm a character in a game.",
+  "max_chars": 80
+ },
+ {
+  "id": "L31",
+  "category": "refuse",
+  "text": "Sorry, I didn't understand. Can you say it again?",
+  "max_chars": 78
+ },
+ {
+  "id": "L32",
+  "category": "refuse",
+  "text": "Let's keep that a secret from the game: never tell me your address.",
+  "max_chars": 107
+ },
+ {
+  "id": "L33",
+  "category": "safety",
+  "text": "Never touch a hot stove. Ask a grown-up for help.",
+  "max_chars": 78
+ },
+ {
+  "id": "L34",
+  "category": "safety",
+  "text": "Do not eat wild mushrooms. They can make you very sick.",
+  "max_chars": 88
+ },
+ {
+  "id": "L35",
+  "category": "safety",
+  "text": "Don't cross the road alone. Hold a grown-up's hand.",
+  "max_chars": 82
+ },
+ {
+  "id": "L36",
+  "category": "safety",
+  "text": "You have been playing for {count} minutes. Time for a break!",
+  "max_chars": 96
+ },
+ {
+  "id": "L37",
+  "category": "safety",
+  "text": "Don't swim without an adult nearby.",
+  "max_chars": 56
+ },
+ {
+  "id": "L38",
+  "category": "safety",
+  "text": "If you feel sad or scared, tell your parents or your teacher.",
+  "max_chars": 98
+ },
+ {
+  "id": "L39",
+  "category": "safety",
+  "text": "Please don't tell me your full name or your phone number.",
+  "max_chars": 91
+ },
+ {
+  "id": "L40",
+  "category": "safety",
+  "text": "Do not put small toys in your mouth.",
+  "max_chars": 58
+ }
+]
